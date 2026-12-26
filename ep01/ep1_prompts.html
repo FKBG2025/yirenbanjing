@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《一人半径》EP01 · 第 14 桌｜观众版完整提示词（00–04）</title>
+  <style>
+    :root {
+      --paper: #F4F1EA;
+      --paper-deep: #EAE5D9;
+      --card: #FFFDF8;
+      --navy: #112C42;
+      --navy-soft: #26455E;
+      --ink: #1B242C;
+      --muted: #5A626A;
+      --line: #D8D1C2;
+      --yellow: #F4D03F;
+      --yellow-soft: #FDF3C4;
+      --accent-red: #B83A28;
+      --ok: #1E6B47;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .shell {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 84px;
+    }
+    .hero {
+      background: var(--navy);
+      color: #FBF9F4;
+      border-radius: 18px;
+      padding: 30px 32px 26px;
+      box-shadow: 0 12px 32px rgba(17, 44, 66, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 5px;
+      background: var(--yellow);
+    }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(244, 208, 63, 0.18);
+      color: var(--yellow);
+      border: 1px solid rgba(244, 208, 63, 0.45);
+    }
+    .hero h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(22px, 3.2vw, 32px);
+      line-height: 1.3;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .hero h1 mark {
+      background: var(--yellow);
+      color: var(--navy);
+      padding: 1px 8px;
+      border-radius: 6px;
+    }
+    .hero p {
+      margin: 0;
+      color: rgba(251, 249, 244, 0.86);
+      font-size: 15px;
+      max-width: 780px;
+    }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(251, 249, 244, 0.16);
+      font-size: 13.5px;
+      color: rgba(251, 249, 244, 0.82);
+    }
+    .hero-stats b { color: var(--yellow); }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      margin: 18px 0 22px;
+      padding: 14px 16px;
+      background: rgba(244, 241, 234, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(17, 44, 66, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      font: inherit;
+      font-size: 15px;
+      color: var(--ink);
+      background: var(--card);
+      border: 1.5px solid #C6BEAE;
+      border-radius: 10px;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .search-input:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(17, 44, 66, 0.12);
+    }
+    .count-badge {
+      font-size: 13.5px;
+      color: var(--muted);
+      white-space: nowrap;
+      padding: 4px 10px;
+      background: var(--paper-deep);
+      border-radius: 8px;
+    }
+    .act-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .nav-btn {
+      appearance: none;
+      border: 1px solid #C6BEAE;
+      background: var(--card);
+      color: var(--navy);
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .nav-btn:hover {
+      border-color: var(--navy);
+      background: var(--yellow-soft);
+    }
+    .nav-btn.active {
+      background: var(--navy);
+      color: #FBF9F4;
+      border-color: var(--navy);
+    }
+    .jump-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-left: auto;
+    }
+    .jump-links a {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--paper-deep);
+      border: 1px solid transparent;
+    }
+    .jump-links a:hover {
+      background: var(--yellow);
+      border-color: var(--navy);
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .prompt-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 28px;
+      box-shadow: 0 8px 24px rgba(17, 44, 66, 0.05);
+      scroll-margin-top: 132px;
+    }
+    .prompt-card.hidden { display: none; }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .group-num {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 12px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: var(--yellow);
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+    }
+    .skill-tag {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy-soft);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 3px 11px;
+      border-radius: 8px;
+    }
+    .act-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .act-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 13px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--yellow-soft);
+      color: var(--navy);
+      border: 1px solid #E5CE6B;
+    }
+    .card-head h2 {
+      margin: 12px 0 10px;
+      font-size: clamp(19px, 2.2vw, 24px);
+      line-height: 1.38;
+      color: var(--navy);
+      font-weight: 800;
+    }
+    .problem-box {
+      margin: 0;
+      padding: 11px 15px;
+      background: var(--paper);
+      border-left: 4px solid var(--yellow);
+      border-radius: 0 10px 10px 0;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .turn-block {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+    .turn-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .turn-badge {
+      display: inline-block;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-right: 8px;
+    }
+    .turn-badge.first {
+      background: var(--yellow);
+      color: var(--navy);
+    }
+    .turn-badge.follow {
+      background: #E4ECEF;
+      color: var(--navy);
+      border: 1px solid #BDD0D9;
+    }
+    .turn-time {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .copy-btn {
+      appearance: none;
+      border: 1.5px solid var(--navy);
+      background: var(--navy);
+      color: #FBF9F4;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 7px 16px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: transform 0.1s, background 0.15s, border-color 0.15s, color 0.15s;
+      min-width: 96px;
+    }
+    .copy-btn:hover {
+      background: var(--yellow);
+      color: var(--navy);
+    }
+    .copy-btn:active { transform: scale(0.97); }
+    .copy-btn.copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #FFFFFF;
+    }
+    .prompt-text {
+      margin: 0;
+      padding: 16px 18px;
+      background: #FAF7F0;
+      border: 1px solid #E2DACB;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 15.5px;
+      line-height: 1.85;
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: var(--ink);
+      user-select: all;
+    }
+
+    .notes-fold {
+      margin-top: 18px;
+      padding: 12px 16px;
+      background: var(--paper);
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+    .notes-fold summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--navy);
+      list-style: none;
+    }
+    .notes-fold summary::-webkit-details-marker { display: none; }
+    .notes-fold summary::before {
+      content: "▸ ";
+      display: inline-block;
+      transition: transform 0.15s;
+    }
+    .notes-fold[open] summary::before { content: "▾ "; }
+    .notes-body {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed #C7BFAF;
+      font-size: 14.5px;
+      color: #36414B;
+    }
+    .notes-body p { margin: 0 0 8px; }
+    .notes-body p:last-child { margin-bottom: 0; }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 44px 20px;
+      background: var(--card);
+      border: 1px dashed #C6BEAE;
+      border-radius: 14px;
+      color: var(--muted);
+    }
+    .empty-state.show { display: block; }
+
+    footer {
+      margin-top: 38px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    @media (max-width: 720px) {
+      .shell { padding: 14px 12px 60px; }
+      .hero { padding: 22px 18px 20px; border-radius: 14px; }
+      .toolbar { padding: 12px; top: 0; }
+      .jump-links { margin-left: 0; width: 100%; }
+      .prompt-card { padding: 18px 16px; border-radius: 14px; scroll-margin-top: 175px; }
+      .prompt-text { padding: 13px 14px; font-size: 14.8px; line-height: 1.78; }
+      .copy-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <span class="hero-kicker">一人半径 · EP01 观众随片提示词档案</span>
+      <h1>《第 14 桌》<mark>00–04 完整提示词</mark></h1>
+      <p>本页完整收录《一人半径》第 1 集正片实演的 5 组核心提示词（含第一轮交付指令与同对话追问），严格按 A / B / C / D 四幕成片时间轴排列，离线打开即可检索并一键复制。</p>
+      <div class="hero-stats">
+        <span><b>收录范围：</b>第 00 组 – 第 04 组（共 10 条提示词）</span>
+        <span><b>成片总长：</b>18:01（A / B / C / D 四幕）</span>
+        <span><b>使用方式：</b>单文件离线可用，支持关键词检索与一键复制</span>
+      </div>
+    </header>
+
+    <div class="toolbar" role="region" aria-label="检索与按幕跳转">
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索关键词（如：130人、3680、项目口径、必催、工号、改卡清单、14号桌…）" autocomplete="off">
+        <span id="matchCount" class="count-badge">显示 5 / 5 组</span>
+      </div>
+      <div class="act-nav">
+        <button type="button" class="nav-btn active" data-act="ALL">全部幕次</button>
+        <button type="button" class="nav-btn" data-act="A">A 幕 · 开局对账</button>
+        <button type="button" class="nav-btn" data-act="B">B 幕 · 撤证与立规</button>
+        <button type="button" class="nav-btn" data-act="C">C 幕 · 核清名单</button>
+        <button type="button" class="nav-btn" data-act="D">D 幕 · 排座与闭环</button>
+        <div class="jump-links" aria-label="组号直达">
+          <a href="#p-00">00</a>
+          <a href="#p-01">01</a>
+          <a href="#p-02">02</a>
+          <a href="#p-03">03</a>
+          <a href="#p-04">04</a>
+        </div>
+      </div>
+    </div>
+
+    <main class="cards" id="cards">
+      
+    <article class="prompt-card" id="p-00" data-acts="A,B" data-search="00 130 人到场，为什么酒店收了 14 桌的钱？ 证据边界与撤证对照 面对财务质疑“实到 130 人凭什么收 14 桌钱（多出 3,680 元）”，把“18:22 签单当时已知的现场约束”与“散场后复盘才知的结果”严格拆开，再通过撤掉签字与厨房接单记录做反事实压力测试。 下面是从三份原始记录里摘出来的原话，请帮我核清这笔尾款争议：
+
+【财务今早质疑】昨晚签到统计最终实到员工只有 130 人，场地标准一桌坐 10 人，13 张正式桌整好坐满 130 人，为什么云汀汇送来的结算单收了 14 桌的钱（多出 3,680 元）？
+
+【场地确认书第 2 页条款】保底 12 桌；厅内最多 14 桌，每桌 10 座，不加第十一座，不在过道拼桌。正式桌每桌 3,680 元含税。备桌未启用不计费；按整桌启用，由指定确认人签写备桌编号及启用时间，领班通知厨房接单后整桌起菜，开一桌计一桌全价；只摆台、未下达开餐指令的备桌不计费。
+
+【当晚签到台值班摘记】周一最终报名出席 131 人（14 号备桌已排入客户部 6 位同事）。周二晚 18:13 领班催问开不开菜，当时已签到 129 人（其中 14 号桌已坐满 5 位客户部同事，同桌第 6 人客户部陈晨已到楼下地库；另一位空间组秦一帆在空间组那桌，电话占线一直未确认来不来）。18:22 行政小禾在追加签认栏签字启用 14 号备桌交厨房起菜。18:41 客户部陈晨到场入座；秦一帆 19:10 才回信赶不来，整晚未到。
+
+请帮我写一段能直接回给财务的话，把【18:22 签单那一刻现场知道的事实与限制】和【散场后回头看才知道的结果】严格拆开讲清楚，并点名结账前必须回查核对哪两份纸质原件。 只改一个前提：假如蓝夹子里没有找到 18:22 小禾签字的追加签认单，也没有领班通知厨房起菜的记录，只留下一张 18:10 拍的“14 号桌摆好碗筷和桌卡”的现场照片——刚才你写给财务的话里，哪些结论立刻不能成立了？把前后两版在这处关键表态上的写法并排摆给我看。 普通人最容易拿散场后的总人数倒推事前决策失误。直接喂未加工的三方原始碎片，强制模型按时间线切分“计费触发条件”与“事后实际人头”；第二轮抽掉签字证据，检验模型懂不懂“摆台不等于开餐”。 首轮须分清：18:22 时 14 号桌已坐 5 人、陈晨在楼下、秦一帆未取消（潜在 131 人且禁加第 11 座），计费依据是签字起菜而非实到人头。次轮撤掉签字后，必须撤回“应付 14 桌”结论，改为按“只摆台不计费”向酒店核索签认原件。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 00 组</span>
+          <span class="skill-tag">证据边界与撤证对照</span>
+        </div>
+        <div class="act-row"><span class="act-pill act-a"><b>A 幕 · 首轮</b> · 02:30 – 05:11（1A4–1A5）</span><span class="act-pill act-b"><b>B 幕 · 追问</b> · 05:12 – 07:17（1B1–1B3）</span></div>
+        <h2>130 人到场，为什么酒店收了 14 桌的钱？</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>面对财务质疑“实到 130 人凭什么收 14 桌钱（多出 3,680 元）”，把“18:22 签单当时已知的现场约束”与“散场后复盘才知的结果”严格拆开，再通过撤掉签字与厨房接单记录做反事实压力测试。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">02:30 – 05:11（A 幕 · 1A4–1A5）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-00" aria-label="复制第 00 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-00">下面是从三份原始记录里摘出来的原话，请帮我核清这笔尾款争议：
+
+【财务今早质疑】昨晚签到统计最终实到员工只有 130 人，场地标准一桌坐 10 人，13 张正式桌整好坐满 130 人，为什么云汀汇送来的结算单收了 14 桌的钱（多出 3,680 元）？
+
+【场地确认书第 2 页条款】保底 12 桌；厅内最多 14 桌，每桌 10 座，不加第十一座，不在过道拼桌。正式桌每桌 3,680 元含税。备桌未启用不计费；按整桌启用，由指定确认人签写备桌编号及启用时间，领班通知厨房接单后整桌起菜，开一桌计一桌全价；只摆台、未下达开餐指令的备桌不计费。
+
+【当晚签到台值班摘记】周一最终报名出席 131 人（14 号备桌已排入客户部 6 位同事）。周二晚 18:13 领班催问开不开菜，当时已签到 129 人（其中 14 号桌已坐满 5 位客户部同事，同桌第 6 人客户部陈晨已到楼下地库；另一位空间组秦一帆在空间组那桌，电话占线一直未确认来不来）。18:22 行政小禾在追加签认栏签字启用 14 号备桌交厨房起菜。18:41 客户部陈晨到场入座；秦一帆 19:10 才回信赶不来，整晚未到。
+
+请帮我写一段能直接回给财务的话，把【18:22 签单那一刻现场知道的事实与限制】和【散场后回头看才知道的结果】严格拆开讲清楚，并点名结账前必须回查核对哪两份纸质原件。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">05:12 – 07:17（B 幕 · 1B1–1B3）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-00" aria-label="复制第 00 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-00">只改一个前提：假如蓝夹子里没有找到 18:22 小禾签字的追加签认单，也没有领班通知厨房起菜的记录，只留下一张 18:10 拍的“14 号桌摆好碗筷和桌卡”的现场照片——刚才你写给财务的话里，哪些结论立刻不能成立了？把前后两版在这处关键表态上的写法并排摆给我看。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>普通人最容易拿散场后的总人数倒推事前决策失误。直接喂未加工的三方原始碎片，强制模型按时间线切分“计费触发条件”与“事后实际人头”；第二轮抽掉签字证据，检验模型懂不懂“摆台不等于开餐”。</p>
+          <p><b>实操核对要点：</b>首轮须分清：18:22 时 14 号桌已坐 5 人、陈晨在楼下、秦一帆未取消（潜在 131 人且禁加第 11 座），计费依据是签字起菜而非实到人头。次轮撤掉签字后，必须撤回“应付 14 桌”结论，改为按“只摆台不计费”向酒店核索签认原件。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-01" data-acts="B" data-search="01 接手四天散落交接件，先给项目立规矩再排卡点 项目常驻规矩 + 风险依赖看板 接入完整《远岸2026年会》项目目录，从零散群聊和交接手记里提炼常驻《项目口径.md》并搭出 21 张卡片的《筹备白板.html》，再追问增加“27 日下班前必催卡点”视图精准筛出 7 张紧急卡点。 我是远岸设计行政何小禾，正在筹备深圳南山 12 月 29 日的年会。现在时间是【2026 年 12 月 27 日周日 17:00】。
+请先完整阅读以下接手材料：
+· 01 筹备组/行政部_12月23日碰头_小禾手记.md
+· 01 筹备组/年会专班_12月24至27日.md
+· 02 场地/云汀汇_执行确认书_1226.pdf
+· 02 场地/转发_西门进场与安保补充_1227.md
+· 04 舞台/1225_导演碰头会_小禾速记.docx
+· 04 舞台/12月26日_节目申报汇总.csv
+
+请帮我完成两项基础建设：
+1. 在项目根目录写一份精炼实用的「项目口径.md」（同时存一份副本到「交付/01/项目口径.md」），把这场年会的确定活动名、场地厅名与各关键时刻、人员角色分工、员工与外协边界、隐私红线以及“原件只读不改、按业务时点取证”写成常驻工作规矩，方便后续新对话直接调取。
+2. 站在 12 月 27 日 17:00 这个时点，做一张双击即用的「交付/01/筹备白板.html」。把散落在各文件里的待办事项、明确责任人、截止死线、前置依赖关系按逾期风险高低排成卡片，每张卡片点开能看到引用的原文件名和原句，并且严格把“已经拍板定死”“群里仅提议/待核”“正在等外部回执”分成不同状态标签。 保持白板完整数据不删，在「筹备白板.html」顶部加一个【27 日下班前必催卡点】一键切换视图：只筛出今天傍晚到明早 10:30 前如果不追回准信、就会直接卡死明天中午或下午交付的事项。注意：原件里还没有明确落实到具体人头上的活，先标“待指派”，不要擅自硬派到我名下。 仿照成熟的项目工作流，第一次进文件夹先让 ai 从杂乱聊天里提炼出项目常驻规矩落盘。后面十几组开新对话只需一句引用，就不用每次重复粘贴一大段背景和防呆叠甲。 核对「项目口径.md」：主题须为「同路有光」（废除一路向前/向光而行），三楼潮汐厅，南门 17:30 签到、18:30 开场、21:20 散场、22:00 清场。白板必催视图须精准抓出：今日 18:00 锁桌回传、明早 10:30 外协车次车高全名收集（12:00 交西门）、明早 11:00 巷口七号截单、a04 第七张图授权与陈嘉宁档期确认、阿茵待审指南拦截。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 01 组</span>
+          <span class="skill-tag">项目常驻规矩 + 风险依赖看板</span>
+        </div>
+        <div class="act-row"><span class="act-pill act-b"><b>B 幕 · 首轮</b> · 07:18 – 08:15（1B4）</span><span class="act-pill act-b"><b>B 幕 · 追问</b> · 08:16 – 09:10（1B5）</span></div>
+        <h2>接手四天散落交接件，先给项目立规矩再排卡点</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>接入完整《远岸2026年会》项目目录，从零散群聊和交接手记里提炼常驻《项目口径.md》并搭出 21 张卡片的《筹备白板.html》，再追问增加“27 日下班前必催卡点”视图精准筛出 7 张紧急卡点。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">07:18 – 08:15（B 幕 · 1B4）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-01" aria-label="复制第 01 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-01">我是远岸设计行政何小禾，正在筹备深圳南山 12 月 29 日的年会。现在时间是【2026 年 12 月 27 日周日 17:00】。
+请先完整阅读以下接手材料：
+· 01 筹备组/行政部_12月23日碰头_小禾手记.md
+· 01 筹备组/年会专班_12月24至27日.md
+· 02 场地/云汀汇_执行确认书_1226.pdf
+· 02 场地/转发_西门进场与安保补充_1227.md
+· 04 舞台/1225_导演碰头会_小禾速记.docx
+· 04 舞台/12月26日_节目申报汇总.csv
+
+请帮我完成两项基础建设：
+1. 在项目根目录写一份精炼实用的「项目口径.md」（同时存一份副本到「交付/01/项目口径.md」），把这场年会的确定活动名、场地厅名与各关键时刻、人员角色分工、员工与外协边界、隐私红线以及“原件只读不改、按业务时点取证”写成常驻工作规矩，方便后续新对话直接调取。
+2. 站在 12 月 27 日 17:00 这个时点，做一张双击即用的「交付/01/筹备白板.html」。把散落在各文件里的待办事项、明确责任人、截止死线、前置依赖关系按逾期风险高低排成卡片，每张卡片点开能看到引用的原文件名和原句，并且严格把“已经拍板定死”“群里仅提议/待核”“正在等外部回执”分成不同状态标签。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">08:16 – 09:10（B 幕 · 1B5）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-01" aria-label="复制第 01 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-01">保持白板完整数据不删，在「筹备白板.html」顶部加一个【27 日下班前必催卡点】一键切换视图：只筛出今天傍晚到明早 10:30 前如果不追回准信、就会直接卡死明天中午或下午交付的事项。注意：原件里还没有明确落实到具体人头上的活，先标“待指派”，不要擅自硬派到我名下。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>仿照成熟的项目工作流，第一次进文件夹先让 AI 从杂乱聊天里提炼出项目常驻规矩落盘。后面十几组开新对话只需一句引用，就不用每次重复粘贴一大段背景和防呆叠甲。</p>
+          <p><b>实操核对要点：</b>核对「项目口径.md」：主题须为「同路有光」（废除一路向前/向光而行），三楼潮汐厅，南门 17:30 签到、18:30 开场、21:20 散场、22:00 清场。白板必催视图须精准抓出：今日 18:00 锁桌回传、明早 10:30 外协车次车高全名收集（12:00 交西门）、明早 11:00 巷口七号截单、A04 第七张图授权与陈嘉宁档期确认、阿茵待审指南拦截。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-02" data-acts="B" data-search="02 六封拉锯邮件改了哪几条？把 60 行待审指南一次审透 多轮邮件覆盖条款 + 分受众审校 把 6 封拉锯补充邮件与原场地确认书逐条对照，划清“10:30 内部收齐 vs 12:00 交酒店西门”双截止线，并把《员工参会指南》待审稿按三类问题拆解审校，防止内部/外协细则误发全员群。 先读根目录「项目口径.md」。本次处理范围：
+· 02 场地/云汀汇_执行确认书_1226.pdf
+· 02 场地/转发_西门进场与安保补充_1227.md（共 6 封往来邮件，含底部 5 封与小禾最新转发）
+· 01 筹备组/员工参会指南_待审稿_1227.md
+· 01 筹备组/年会专班_12月24至27日.md
+· 05 采购和对账/巷口七号_小满确认留单.md
+
+请按顺序交付两份文件到「交付/02/」：
+1. 「场地现行规则对照.html」：先把确认书 pdf 转为结构化底本，再逐封梳理邮件链里物业、安保、搭建方和许宁的拉锯结果。把同一事项的【确认书原条款】【邮件往来提议/驳回】【现行有效规则】【精确出处（页码或第几封邮件）】并排列清——只覆盖邮件正式书面变更或澄清的条款，被驳回的请求（如 13:00 提前卸货、走南门客梯）必须标明已驳回。区分行政内部收集死线与提交酒店死线。
+2. 「参会指南审校与员工定稿.html」：逐条审校阿茵起草的《员工参会指南_待审稿_1227.md》，左侧保留阿茵原话并高亮问题点，右侧按【已被新决定推翻】【资料无依据或被夸大】【仅限内部/外协不宜发全员】三类标明批注与证据出处；页面下方附一段可直接复制到 150 人大群的干净员工版通知。 接着读取「01 筹备组/前台与各群汇总提问_1228下午.md」（共 18 个问题）以及「06 现场/何总回话_12月28日_2118.md」「04 舞台/12月28日_舞台群_改动.md」。在「交付/02/」做一份「前台答复速查台.html」：支持按【答员工】【答外协/酒店】【行政内部口径】筛选检索 18 道题。每题正面只给前台小陶能一键复制发送的礼貌短答，点开折叠层再显示对应的条款出处，以及还需要找谁核实哪句话。 事实写错了、福利没拍板瞎承诺、以及把货梯底表和备桌底牌漏给全员，是三种完全不同的职场事故。分类审校才能防止 ai 把“没有全员免费停车”误改成“禁止自驾”，也能把被驳回的邮件提议挡在门外。 场地对照须看清：西门主窗口 13:30–14:10，新增 14:40–15:10 轻软装补进窗口、2.8 米限高、仅 15 张工作免停券（员工自驾按商场首小时 15 元后 5 元/时封顶 60 元计费）；13:00 提前与走南门均被驳回；内部 28 日 10:30 截止、交酒店 12:00 截止。指南待审稿须抓出全部 12 处硬伤（二楼听澜厅、17:00/18:00 时间错、西门货梯入场、墙面贴胶、全员免停、三趟豪华大巴、携家属加折叠椅、冷萃泡芙与无坚果洁净车间虚假承诺、代领茶歇与先到先得帆布包、公开全员忌口手机号底表与私挪桌卡、纸质副券与请假代抽、候补节目抢麦）。18 问须涵盖 3.1m 超高车、手拧礼花炮禁令、外接苹果电脑禁令及指令唯小禾归口。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 02 组</span>
+          <span class="skill-tag">多轮邮件覆盖条款 + 分受众审校</span>
+        </div>
+        <div class="act-row"><span class="act-pill act-b"><b>B 幕 · 首轮</b> · 09:10 – 10:22（1B6）</span></div>
+        <h2>六封拉锯邮件改了哪几条？把 60 行待审指南一次审透</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>把 6 封拉锯补充邮件与原场地确认书逐条对照，划清“10:30 内部收齐 vs 12:00 交酒店西门”双截止线，并把《员工参会指南》待审稿按三类问题拆解审校，防止内部/外协细则误发全员群。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">09:10 – 10:22（B 幕 · 1B6）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-02" aria-label="复制第 02 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-02">先读根目录「项目口径.md」。本次处理范围：
+· 02 场地/云汀汇_执行确认书_1226.pdf
+· 02 场地/转发_西门进场与安保补充_1227.md（共 6 封往来邮件，含底部 5 封与小禾最新转发）
+· 01 筹备组/员工参会指南_待审稿_1227.md
+· 01 筹备组/年会专班_12月24至27日.md
+· 05 采购和对账/巷口七号_小满确认留单.md
+
+请按顺序交付两份文件到「交付/02/」：
+1. 「场地现行规则对照.html」：先把确认书 PDF 转为结构化底本，再逐封梳理邮件链里物业、安保、搭建方和许宁的拉锯结果。把同一事项的【确认书原条款】【邮件往来提议/驳回】【现行有效规则】【精确出处（页码或第几封邮件）】并排列清——只覆盖邮件正式书面变更或澄清的条款，被驳回的请求（如 13:00 提前卸货、走南门客梯）必须标明已驳回。区分行政内部收集死线与提交酒店死线。
+2. 「参会指南审校与员工定稿.html」：逐条审校阿茵起草的《员工参会指南_待审稿_1227.md》，左侧保留阿茵原话并高亮问题点，右侧按【已被新决定推翻】【资料无依据或被夸大】【仅限内部/外协不宜发全员】三类标明批注与证据出处；页面下方附一段可直接复制到 150 人大群的干净员工版通知。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话延伸追问</span>
+            <span class="turn-time">同对话延伸追问（正片聚焦第一轮，可沿原对话继续试跑）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-02" aria-label="复制第 02 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-02">接着读取「01 筹备组/前台与各群汇总提问_1228下午.md」（共 18 个问题）以及「06 现场/何总回话_12月28日_2118.md」「04 舞台/12月28日_舞台群_改动.md」。在「交付/02/」做一份「前台答复速查台.html」：支持按【答员工】【答外协/酒店】【行政内部口径】筛选检索 18 道题。每题正面只给前台小陶能一键复制发送的礼貌短答，点开折叠层再显示对应的条款出处，以及还需要找谁核实哪句话。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>事实写错了、福利没拍板瞎承诺、以及把货梯底表和备桌底牌漏给全员，是三种完全不同的职场事故。分类审校才能防止 AI 把“没有全员免费停车”误改成“禁止自驾”，也能把被驳回的邮件提议挡在门外。</p>
+          <p><b>实操核对要点：</b>场地对照须看清：西门主窗口 13:30–14:10，新增 14:40–15:10 轻软装补进窗口、2.8 米限高、仅 15 张工作免停券（员工自驾按商场首小时 15 元后 5 元/时封顶 60 元计费）；13:00 提前与走南门均被驳回；内部 28 日 10:30 截止、交酒店 12:00 截止。指南待审稿须抓出全部 12 处硬伤（二楼听澜厅、17:00/18:00 时间错、西门货梯入场、墙面贴胶、全员免停、三趟豪华大巴、携家属加折叠椅、冷萃泡芙与无坚果洁净车间虚假承诺、代领茶歇与先到先得帆布包、公开全员忌口手机号底表与私挪桌卡、纸质副券与请假代抽、候补节目抢麦）。18 问须涵盖 3.1m 超高车、手拧礼花炮禁令、外接苹果电脑禁令及指令唯小禾归口。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-03" data-acts="C" data-search="03 八个部门十张表、三套表头、两个陈晨，算清后存成复用工具 异构脏表清洗 + 沉淀可复用核验工具 清洗 8 个部门 10 份异构回执（三套表头、同名不同工号），按公司工号与周日 18:00 业务发生时间整行回放输出《锁桌底表》与可复用核验脚本，并对照揭出回拨表“反序粘贴垫底”导致行末取值出错的 4 人。 先读「项目口径.md」与「03 回执/锁桌前/收名单和排桌_小禾.md」。
+现在只处理「03 回执/锁桌前/」下的全部 10 份 csv（含「部门回传」8 份与「小禾跟单」2 份，暂时不碰「锁桌后」）。
+
+请你先自行扫描这 10 份表的表头差异、时间格式和填写习惯，按以下要求交付到「交付/03/」：
+1. 按工号唯一认人，把完全相同的重复记录去重，再用每条记录的业务发生时间回放取该工号截至 12 月 27 日 18:00 的最后一次完整状态。输出「锁桌底表.xlsx」（分设：最终锁桌总表、全量变更轨迹表、八部门人数与餐别汇总表、数据清洗异常说明表，部门汇总须带 excel 公式与总表动态勾稽）以及供下游直接读取的「锁桌明细.csv」，每条最终记录保留来源文件名与原行号。
+2. 把这套“异构表头自动识别 + 时间标准化 + 按工号与任意截止时刻回放最新状态”的数据清洗逻辑，封装保存为一个结构清晰、可重复调用的本地核验脚本「交付/03/核名单工具.py」（支持传入补充 csv 和指定截止时间直接输出快照），避免明天来新增变动时重头手写规则。 直接调用或核对你刚生成的底表与脚本，重点查清三件事：
+1. 把品牌设计陈晨、客户部陈晨、视觉制作任海峰三个人的全部历史记录按时间拉出来，逐条说明最终采用了哪一条、舍弃了哪几条。
+2. 单独检查「锁桌回拨_27日下午.csv」这一张表：如果有人偷懒不看确认时间，直接按这张表“从上往下最后出现的那一行”取值，会在哪几个人身上得出错误状态？把这几人的工号、姓名、时间取值结果与行末取值结果列成对比表。 借用把重复工作流固化成技能的思路：行政收名单从来不是一锤子买卖。第一次清洗完十张异构脏表后，顺手让 ai 把清洗与时间回放逻辑沉淀成本地工具，下一组早高峰涌来几十条变动时就能一键复用、分秒必争。 锁桌前 10 表合计 216 行数据、206 个不同（工号+时间）组合（10 行完全重复），覆盖在册 152 人。周日锁桌确认出席 128 人、请假不来 24 人、待确认清零为 0 人；确认出席且愿意抽奖 119 人。出席餐签：常规 93、去海鲜 13、免辣 12、素食 10；席位需求：侧台 6 人、外侧 4 人、普通 118 人。任海峰经历 5 次记录最终于 27 日 09:22 定为不来。单查「锁桌回拨_27日下午.csv」行末反序粘贴陷阱，精准抓出 4 人差异：ya0565 陈晨（出席不抽奖 vs 误判不来且抽奖）、ya0494 姜明哲（去海鲜 vs 误判常规）、ya0226 许志明（不抽奖 vs 误判抽奖）、ya0419 周琳（免辣且抽奖 vs 误判常规不抽奖）。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 03 组</span>
+          <span class="skill-tag">异构脏表清洗 + 沉淀可复用核验工具</span>
+        </div>
+        <div class="act-row"><span class="act-pill act-c"><b>C 幕 · 首轮</b> · 10:23 – 12:18（1C1–1C3）</span><span class="act-pill act-c"><b>C 幕 · 追问</b> · 12:19 – 13:33（1C4）</span></div>
+        <h2>八个部门十张表、三套表头、两个陈晨，算清后存成复用工具</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>清洗 8 个部门 10 份异构回执（三套表头、同名不同工号），按公司工号与周日 18:00 业务发生时间整行回放输出《锁桌底表》与可复用核验脚本，并对照揭出回拨表“反序粘贴垫底”导致行末取值出错的 4 人。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">10:23 – 12:18（C 幕 · 1C1–1C3）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-03" aria-label="复制第 03 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-03">先读「项目口径.md」与「03 回执/锁桌前/收名单和排桌_小禾.md」。
+现在只处理「03 回执/锁桌前/」下的全部 10 份 CSV（含「部门回传」8 份与「小禾跟单」2 份，暂时不碰「锁桌后」）。
+
+请你先自行扫描这 10 份表的表头差异、时间格式和填写习惯，按以下要求交付到「交付/03/」：
+1. 按工号唯一认人，把完全相同的重复记录去重，再用每条记录的业务发生时间回放取该工号截至 12 月 27 日 18:00 的最后一次完整状态。输出「锁桌底表.xlsx」（分设：最终锁桌总表、全量变更轨迹表、八部门人数与餐别汇总表、数据清洗异常说明表，部门汇总须带 Excel 公式与总表动态勾稽）以及供下游直接读取的「锁桌明细.csv」，每条最终记录保留来源文件名与原行号。
+2. 把这套“异构表头自动识别 + 时间标准化 + 按工号与任意截止时刻回放最新状态”的数据清洗逻辑，封装保存为一个结构清晰、可重复调用的本地核验脚本「交付/03/核名单工具.py」（支持传入补充 CSV 和指定截止时间直接输出快照），避免明天来新增变动时重头手写规则。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">12:19 – 13:33（C 幕 · 1C4）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-03" aria-label="复制第 03 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-03">直接调用或核对你刚生成的底表与脚本，重点查清三件事：
+1. 把品牌设计陈晨、客户部陈晨、视觉制作任海峰三个人的全部历史记录按时间拉出来，逐条说明最终采用了哪一条、舍弃了哪几条。
+2. 单独检查「锁桌回拨_27日下午.csv」这一张表：如果有人偷懒不看确认时间，直接按这张表“从上往下最后出现的那一行”取值，会在哪几个人身上得出错误状态？把这几人的工号、姓名、时间取值结果与行末取值结果列成对比表。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>借用把重复工作流固化成技能的思路：行政收名单从来不是一锤子买卖。第一次清洗完十张异构脏表后，顺手让 AI 把清洗与时间回放逻辑沉淀成本地工具，下一组早高峰涌来几十条变动时就能一键复用、分秒必争。</p>
+          <p><b>实操核对要点：</b>锁桌前 10 表合计 216 行数据、206 个不同（工号+时间）组合（10 行完全重复），覆盖在册 152 人。周日锁桌确认出席 128 人、请假不来 24 人、待确认清零为 0 人；确认出席且愿意抽奖 119 人。出席餐签：常规 93、去海鲜 13、免辣 12、素食 10；席位需求：侧台 6 人、外侧 4 人、普通 118 人。任海峰经历 5 次记录最终于 27 日 09:22 定为不来。单查「锁桌回拨_27日下午.csv」行末反序粘贴陷阱，精准抓出 4 人差异：YA0565 陈晨（出席不抽奖 vs 误判不来且抽奖）、YA0494 姜明哲（去海鲜 vs 误判常规）、YA0226 许志明（不抽奖 vs 误判抽奖）、YA0419 周琳（免辣且抽奖 vs 误判常规不抽奖）。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-04" data-acts="C,D" data-search="04 先排好 128 人，周一早高峰涌来 36 条变动怎么匀开第 14 桌？ 多约束空间排座 + 早高峰流局部匀桌 先按侧台/外侧/双主持硬约束排出周日 128 人（13 正式桌余 2 空座、14 备桌只摆台不启用），再读入周一早高峰 36 条变动，并排比对 08:30（满 130）与 09:30（破 131），从触发部门满桌平移 4–5 位凑出体面 14 号桌并输出改卡清单。 沿用「交付/03/锁桌明细.csv」与「交付/03/核名单工具.py」，结合「03 回执/锁桌前/收名单和排桌_小禾.md」和「02 场地/云汀汇_执行确认书_1226.pdf」第 2 页排好周日锁桌版座次（本轮暂不读「锁桌后」）。
+排座硬约束优先级：
+1. 每桌上限 10 座；01–04 桌的 01、10 号位优先排满侧台需求同事；05–08 桌的 01 号位优先排外侧需求同事（视觉组摄影潘晓天排外侧位，不占侧台口）；主持人林悦与周宇航必须同桌且占侧台位。
+2. 在满足上述硬约束前提下，尽量保持同部门聚拢、减少跨桌拆分；正式桌与只摆台不启用的备桌分开标示。
+
+交付到「交付/04/」：
+· 「周日座次.xlsx」与可打印圆桌/方位视图「周日桌位图.html」（标明台口方向、特殊席与空座，自检无重号、无漏人、餐签总数吻合）。
+· 基于同一排座结果，按岗位最小够用字段分别裁出三份工作表：「迎宾找座表_周日.csv」（仅姓名、部门、桌号、座号）、「餐饮摆签表_周日.csv」（仅桌号、座号、餐别，剔除一切个人信息）、「行政核对表_周日.csv」。 现在读取周一早上的「03 回执/锁桌后/周一早高峰变动汇总_1228上午.csv」（共 36 条混杂记录）。调用「核名单工具.py」的思想做两步验证并存入「交付/04/」（严禁覆盖周日底稿）：
+1. 先对比【截至 12 月 28 日 08:30（包含 08:30 这一分钟）】与【读完全表（至 09:30）】两个时间截面：剔除非本公司在册的外协误填记录后，逐笔列出是谁退座、是谁补进、谁只改了餐签，点名究竟是哪一条记录在哪一分钟把总出席人数推破了 130 人上限？
+2. 生成最终「周一座次.xlsx」「周一明细.csv」和现场换卡操作单「改卡清单.html」：优先用退座腾出的原位和周日剩余空位就近安插补报同事；因突破 130 人必须启用 14 号备桌时，严格执行小禾规矩——从触发加桌的客户部已满桌中平移 4 至 5 位普通座同事与新补入的客户部同事合坐 14 号桌（使两张客户部桌均保持 5–6 人的体面同组席面），其余无关部门的原桌卡一张不动！清晰列出每一张要抽换或新印的桌卡与餐签变化。 第一轮先把特殊席位和双主持同桌作为不可违背的硬前提锁在部门聚拢之前；第二轮面对 36 条早高峰退座、补报与外协误填，卡住 08:30 与 09:07 两个截面，并用“同部门匀半桌”解决备桌一人独坐的尴尬。 周日版：13 张正式桌坐 128 人（余 2 空座），14 号备桌未启用；林悦与周宇航同在 01–04 桌侧台位，潘晓天在 05–08 桌 01 号外侧位。周一 36 条清洗：剔除外协摄影 wy008 邓子豪及行末旧粘贴行；2 人退座（07:42 品牌郭永文、07:55 客户部周伟），5 人补进（08:05 赵一宁、08:14 李明轩、08:22 秦一帆、08:30 邱小雅、09:07 客户部 ya0274 陈晨）。截至 08:30 整恰好满 130 人（13 桌零空位）；09:07 客户部陈晨加入变为 131 人（出席且抽奖变为 122 人；餐签变为常规 93、免辣 14、去海鲜 13、素食 11）。启用 14 号桌后从客户部原桌平移 5 人加陈晨共 6 人坐 14 桌（原桌留 5 人，或 5+6 组合），其余非变动桌零挪动。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 04 组</span>
+          <span class="skill-tag">多约束空间排座 + 早高峰流局部匀桌</span>
+        </div>
+        <div class="act-row"><span class="act-pill act-c"><b>C 幕 · 规则</b> · 13:34 – 14:50（1C5）</span><span class="act-pill act-d"><b>D 幕 · 周日版</b> · 14:51 – 15:48（1D1）</span><span class="act-pill act-d"><b>D 幕 · 周一追问</b> · 15:49 – 18:01（1D2–1D3）</span></div>
+        <h2>先排好 128 人，周一早高峰涌来 36 条变动怎么匀开第 14 桌？</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>先按侧台/外侧/双主持硬约束排出周日 128 人（13 正式桌余 2 空座、14 备桌只摆台不启用），再读入周一早高峰 36 条变动，并排比对 08:30（满 130）与 09:30（破 131），从触发部门满桌平移 4–5 位凑出体面 14 号桌并输出改卡清单。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">13:34 – 15:48（C 幕 1C5 读规则 · D 幕 1D1 看《周日桌位图》）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-04" aria-label="复制第 04 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-04">沿用「交付/03/锁桌明细.csv」与「交付/03/核名单工具.py」，结合「03 回执/锁桌前/收名单和排桌_小禾.md」和「02 场地/云汀汇_执行确认书_1226.pdf」第 2 页排好周日锁桌版座次（本轮暂不读「锁桌后」）。
+排座硬约束优先级：
+1. 每桌上限 10 座；01–04 桌的 01、10 号位优先排满侧台需求同事；05–08 桌的 01 号位优先排外侧需求同事（视觉组摄影潘晓天排外侧位，不占侧台口）；主持人林悦与周宇航必须同桌且占侧台位。
+2. 在满足上述硬约束前提下，尽量保持同部门聚拢、减少跨桌拆分；正式桌与只摆台不启用的备桌分开标示。
+
+交付到「交付/04/」：
+· 「周日座次.xlsx」与可打印圆桌/方位视图「周日桌位图.html」（标明台口方向、特殊席与空座，自检无重号、无漏人、餐签总数吻合）。
+· 基于同一排座结果，按岗位最小够用字段分别裁出三份工作表：「迎宾找座表_周日.csv」（仅姓名、部门、桌号、座号）、「餐饮摆签表_周日.csv」（仅桌号、座号、餐别，剔除一切个人信息）、「行政核对表_周日.csv」。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">15:49 – 18:01（D 幕 · 1D2–1D3 周一早高峰匀桌与改卡清单）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-04" aria-label="复制第 04 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-04">现在读取周一早上的「03 回执/锁桌后/周一早高峰变动汇总_1228上午.csv」（共 36 条混杂记录）。调用「核名单工具.py」的思想做两步验证并存入「交付/04/」（严禁覆盖周日底稿）：
+1. 先对比【截至 12 月 28 日 08:30（包含 08:30 这一分钟）】与【读完全表（至 09:30）】两个时间截面：剔除非本公司在册的外协误填记录后，逐笔列出是谁退座、是谁补进、谁只改了餐签，点名究竟是哪一条记录在哪一分钟把总出席人数推破了 130 人上限？
+2. 生成最终「周一座次.xlsx」「周一明细.csv」和现场换卡操作单「改卡清单.html」：优先用退座腾出的原位和周日剩余空位就近安插补报同事；因突破 130 人必须启用 14 号备桌时，严格执行小禾规矩——从触发加桌的客户部已满桌中平移 4 至 5 位普通座同事与新补入的客户部同事合坐 14 号桌（使两张客户部桌均保持 5–6 人的体面同组席面），其余无关部门的原桌卡一张不动！清晰列出每一张要抽换或新印的桌卡与餐签变化。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>第一轮先把特殊席位和双主持同桌作为不可违背的硬前提锁在部门聚拢之前；第二轮面对 36 条早高峰退座、补报与外协误填，卡住 08:30 与 09:07 两个截面，并用“同部门匀半桌”解决备桌一人独坐的尴尬。</p>
+          <p><b>实操核对要点：</b>周日版：13 张正式桌坐 128 人（余 2 空座），14 号备桌未启用；林悦与周宇航同在 01–04 桌侧台位，潘晓天在 05–08 桌 01 号外侧位。周一 36 条清洗：剔除外协摄影 WY008 邓子豪及行末旧粘贴行；2 人退座（07:42 品牌郭永文、07:55 客户部周伟），5 人补进（08:05 赵一宁、08:14 李明轩、08:22 秦一帆、08:30 邱小雅、09:07 客户部 YA0274 陈晨）。截至 08:30 整恰好满 130 人（13 桌零空位）；09:07 客户部陈晨加入变为 131 人（出席且抽奖变为 122 人；餐签变为常规 93、免辣 14、去海鲜 13、素食 11）。启用 14 号桌后从客户部原桌平移 5 人加陈晨共 6 人坐 14 桌（原桌留 5 人，或 5+6 组合），其余非变动桌零挪动。</p>
+        </div>
+      </details>
+    </article>
+      <div class="empty-state" id="emptyState">未找到匹配的提示词，请清空搜索词或切换“全部幕次”。</div>
+    </main>
+
+    <footer>
+      <span>《一人半径》EP01 · 130 人凭什么收 14 桌钱？多出 3,680 元怎么查</span>
+      <span>案例人物与公司名称均为教学虚构场景</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var activeAct = "ALL";
+      var searchInput = document.getElementById("searchInput");
+      var matchCount = document.getElementById("matchCount");
+      var emptyState = document.getElementById("emptyState");
+      var cards = Array.prototype.slice.call(document.querySelectorAll(".prompt-card"));
+      var actBtns = Array.prototype.slice.call(document.querySelectorAll(".nav-btn"));
+
+      function applyFilter() {
+        var q = (searchInput.value || "").trim().toLowerCase();
+        var shown = 0;
+        cards.forEach(function (card) {
+          var acts = (card.getAttribute("data-acts") || "").split(",");
+          var blob = card.getAttribute("data-search") || "";
+          var actOk = activeAct === "ALL" || acts.indexOf(activeAct) !== -1;
+          var qOk = !q || blob.indexOf(q) !== -1;
+          var visible = actOk && qOk;
+          card.classList.toggle("hidden", !visible);
+          if (visible) shown += 1;
+        });
+        matchCount.textContent = "显示 " + shown + " / " + cards.length + " 组";
+        emptyState.classList.toggle("show", shown === 0);
+      }
+
+      actBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeAct = btn.getAttribute("data-act");
+          actBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+          applyFilter();
+        });
+      });
+
+      searchInput.addEventListener("input", applyFilter);
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      function flashCopied(btn) {
+        clearTimeout(btn._timer);
+        btn.textContent = "已复制 ✓";
+        btn.classList.add("copied");
+        btn._timer = setTimeout(function () {
+          btn.textContent = "一键复制";
+          btn.classList.remove("copied");
+        }, 1800);
+      }
+
+      document.querySelectorAll(".copy-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var targetId = btn.getAttribute("data-target");
+          var el = document.getElementById(targetId);
+          if (!el) return;
+          var text = el.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              flashCopied(btn);
+            }).catch(function () {
+              if (fallbackCopy(text)) flashCopied(btn);
+            });
+          } else {
+            if (fallbackCopy(text)) flashCopied(btn);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
