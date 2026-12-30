@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《一人半径》EP02 · 取消 120 元优惠，只贵 36 元？｜观众版完整提示词（05–10）</title>
+  <style>
+    :root {
+      --paper: #F4F1EA;
+      --paper-deep: #EAE5D9;
+      --card: #FFFDF8;
+      --navy: #112C42;
+      --navy-soft: #26455E;
+      --ink: #1B242C;
+      --muted: #5A626A;
+      --line: #D8D1C2;
+      --yellow: #F4D03F;
+      --yellow-soft: #FDF3C4;
+      --accent-red: #B83A28;
+      --ok: #1E6B47;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .shell {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 84px;
+    }
+    .hero {
+      background: var(--navy);
+      color: #FBF9F4;
+      border-radius: 18px;
+      padding: 30px 32px 26px;
+      box-shadow: 0 12px 32px rgba(17, 44, 66, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 5px;
+      background: var(--yellow);
+    }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(244, 208, 63, 0.18);
+      color: var(--yellow);
+      border: 1px solid rgba(244, 208, 63, 0.45);
+    }
+    .hero h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(22px, 3.2vw, 32px);
+      line-height: 1.3;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .hero h1 mark {
+      background: var(--yellow);
+      color: var(--navy);
+      padding: 1px 8px;
+      border-radius: 6px;
+    }
+    .hero p {
+      margin: 0;
+      color: rgba(251, 249, 244, 0.86);
+      font-size: 15px;
+      max-width: 780px;
+    }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(251, 249, 244, 0.16);
+      font-size: 13.5px;
+      color: rgba(251, 249, 244, 0.82);
+    }
+    .hero-stats b { color: var(--yellow); }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      margin: 18px 0 22px;
+      padding: 14px 16px;
+      background: rgba(244, 241, 234, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(17, 44, 66, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      font: inherit;
+      font-size: 15px;
+      color: var(--ink);
+      background: var(--card);
+      border: 1.5px solid #C6BEAE;
+      border-radius: 10px;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .search-input:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(17, 44, 66, 0.12);
+    }
+    .count-badge {
+      font-size: 13.5px;
+      color: var(--muted);
+      white-space: nowrap;
+      padding: 4px 10px;
+      background: var(--paper-deep);
+      border-radius: 8px;
+    }
+    .act-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .nav-btn {
+      appearance: none;
+      border: 1px solid #C6BEAE;
+      background: var(--card);
+      color: var(--navy);
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .nav-btn:hover {
+      border-color: var(--navy);
+      background: var(--yellow-soft);
+    }
+    .nav-btn.active {
+      background: var(--navy);
+      color: #FBF9F4;
+      border-color: var(--navy);
+    }
+    .jump-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-left: auto;
+    }
+    .jump-links a {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--paper-deep);
+      border: 1px solid transparent;
+    }
+    .jump-links a:hover {
+      background: var(--yellow);
+      border-color: var(--navy);
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .prompt-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 28px;
+      box-shadow: 0 8px 24px rgba(17, 44, 66, 0.05);
+      scroll-margin-top: 132px;
+    }
+    .prompt-card.hidden { display: none; }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .group-num {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 12px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: var(--yellow);
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+    }
+    .skill-tag {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy-soft);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 3px 11px;
+      border-radius: 8px;
+    }
+    .act-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .act-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 13px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--yellow-soft);
+      color: var(--navy);
+      border: 1px solid #E5CE6B;
+    }
+    .card-head h2 {
+      margin: 12px 0 10px;
+      font-size: clamp(19px, 2.2vw, 24px);
+      line-height: 1.38;
+      color: var(--navy);
+      font-weight: 800;
+    }
+    .problem-box {
+      margin: 0;
+      padding: 11px 15px;
+      background: var(--paper);
+      border-left: 4px solid var(--yellow);
+      border-radius: 0 10px 10px 0;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .turn-block {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+    .turn-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .turn-badge {
+      display: inline-block;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-right: 8px;
+    }
+    .turn-badge.first {
+      background: var(--yellow);
+      color: var(--navy);
+    }
+    .turn-badge.follow {
+      background: #E4ECEF;
+      color: var(--navy);
+      border: 1px solid #BDD0D9;
+    }
+    .turn-time {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .copy-btn {
+      appearance: none;
+      border: 1.5px solid var(--navy);
+      background: var(--navy);
+      color: #FBF9F4;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 7px 16px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: transform 0.1s, background 0.15s, border-color 0.15s, color 0.15s;
+      min-width: 96px;
+    }
+    .copy-btn:hover {
+      background: var(--yellow);
+      color: var(--navy);
+    }
+    .copy-btn:active { transform: scale(0.97); }
+    .copy-btn.copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #FFFFFF;
+    }
+    .prompt-text {
+      margin: 0;
+      padding: 16px 18px;
+      background: #FAF7F0;
+      border: 1px solid #E2DACB;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 15.5px;
+      line-height: 1.85;
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: var(--ink);
+      user-select: all;
+    }
+
+    .notes-fold {
+      margin-top: 18px;
+      padding: 12px 16px;
+      background: var(--paper);
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+    .notes-fold summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--navy);
+      list-style: none;
+    }
+    .notes-fold summary::-webkit-details-marker { display: none; }
+    .notes-fold summary::before {
+      content: "▸ ";
+      display: inline-block;
+      transition: transform 0.15s;
+    }
+    .notes-fold[open] summary::before { content: "▾ "; }
+    .notes-body {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed #C7BFAF;
+      font-size: 14.5px;
+      color: #36414B;
+    }
+    .notes-body p { margin: 0 0 8px; }
+    .notes-body p:last-child { margin-bottom: 0; }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 44px 20px;
+      background: var(--card);
+      border: 1px dashed #C6BEAE;
+      border-radius: 14px;
+      color: var(--muted);
+    }
+    .empty-state.show { display: block; }
+
+    footer {
+      margin-top: 38px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    @media (max-width: 720px) {
+      .shell { padding: 14px 12px 60px; }
+      .hero { padding: 22px 18px 20px; border-radius: 14px; }
+      .toolbar { padding: 12px; top: 0; }
+      .jump-links { margin-left: 0; width: 100%; }
+      .prompt-card { padding: 18px 16px; border-radius: 14px; scroll-margin-top: 175px; }
+      .prompt-text { padding: 13px 14px; font-size: 14.8px; line-height: 1.78; }
+      .copy-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <span class="hero-kicker">一人半径 · EP02 观众随片提示词档案</span>
+      <h1>《取消 120 元优惠，只贵 36 元？》<mark>05–10 完整提示词</mark></h1>
+      <p>本页完整收录《一人半径》第 2 集正片实演的 7 组核心任务提示词（含第一轮交付指令与同对话追问，共 14 条），严格按 A / B / C / D 四幕成片时间轴排列，单文件离线打开即可检索并一键复制。</p>
+      <div class="hero-stats">
+        <span><b>收录范围：</b>第 05、05+、06、07、08、09、10 组（共 14 条提示词）</span>
+        <span><b>成片总长：</b>24:53（A / B / C / D 四幕）</span>
+        <span><b>使用方式：</b>单文件零外网依赖，支持关键词检索、按幕筛选与一键复制</span>
+      </div>
+    </header>
+
+    <div class="toolbar" role="region" aria-label="检索与按幕跳转">
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索关键词（如：2080、36、AGENTS.md、单据号、90200、轻量底本、反问、看板、子代理、2.8米…）" autocomplete="off">
+        <span id="matchCount" class="count-badge">显示 7 / 7 组</span>
+      </div>
+      <div class="act-nav">
+        <button type="button" class="nav-btn active" data-act="ALL">全部幕次</button>
+        <button type="button" class="nav-btn" data-act="A">A 幕 · 茶歇凑单寻优</button>
+        <button type="button" class="nav-btn" data-act="B">B 幕 · 立规提速与核预算</button>
+        <button type="button" class="nav-btn" data-act="C">C 幕 · 四项高频办公法</button>
+        <button type="button" class="nav-btn" data-act="D">D 幕 · 交单边界与首尾回查</button>
+        <div class="jump-links" aria-label="组号直达">
+          <a href="#p-05">05</a>
+          <a href="#p-05p">05+</a>
+          <a href="#p-06">06</a>
+          <a href="#p-07">07</a>
+          <a href="#p-08">08</a>
+          <a href="#p-09">09</a>
+          <a href="#p-10">10</a>
+        </div>
+      </div>
+    </div>
+
+    <main class="cards" id="cards">
+    <article class="prompt-card" id="p-05" data-acts="A,D" data-search="05 第 05 组 七款点心三种盒规还要顾忌口和满减，怎么凑出不浪费的最低价？ 非结构化约束提取 + 多维整数寻优 店长给的 7 款点心混着冷藏限制、6/8/10 三种整盒规格、咸甜素食无坚果 5 条硬指标，外加“满 2,200 元立减 120 元”阶梯优惠。先剔除现场无冷柜无法存放的冷萃泡芙，对剩余 6 款编写全局组合枚举求出实付最低价（2,080 元）；再追问测算“取消 120 元满减”与“机动留量收紧为 +1”的敏感度差异，揭开“少拿 1 款点心反而多花 36 元”的原因。 读取「05 采购和对账/巷口七号_小满确认留单.md」「02 场地/转发_西门进场与安保补充_1227.md」中的茶歇规定，并从「交付/03/锁桌明细.csv」和「交付/04/周一明细.csv」读取周日与周一两版真实确认出席人数与素食人数。
+
+请先核查店长给的 7 款产品里哪一款违反了场地确认书与补充邮件的现场存放条件必须直接排除；再对剩余合规款式编写完整组合枚举程序，分别求出【周日锁桌人数版】与【周一最终人数版】满足小满全部五条硬指标（总份数区间、最少入选品类数、招牌保底盘数、咸口占比与牛肉款下限、全素份数与无坚果占比）且计入“满 2,200 元立减 120 元”阶梯优惠后的【实付最低价】方案。
+
+交付到「交付/05/」：
+· 「茶歇寻优对比.xlsx」：列出周日最优解、周一最优解、每款的盘/盒/袋数、折合总个数、富余个数、各项比例达标验算表，以及排名前十的近似可行组合对比（让我看清周一为什么要故意凑满减）。
+· 「发阿岚核单微信草稿.md」：按周一最优方案生成小满 11:00 前能直接发给店长阿岚锁单的准确明细、南门交接时刻、接货人与开票结算说明。 保持周一出席人数和其他五条配比硬约束一字不改，在「茶歇寻优对比.xlsx」新增一页敏感度对照，测算两个问题：
+1. 假如店里年底取消了“满 2,200 元立减 120 元”活动，周一最省钱的买法会变成哪几个数字？实付总价反而比刚才凑满减贵了多少、少了哪款点心？
+2. 在恢复满减的前提下，如果把“额外加 4 个机动留量”收紧成“只加 1 个机动留量”，周一最低实付价能降到多少？保留正式下单方案不变。 两款点心做除法心算就能搞定，但 7 款产品叠加冷藏排除项、3 种盒规、5 道配比线和满 2,200 减 120 的非线性跳变，手工凑单极易卡在 2,116 元错失满减。让 ai 先排雷再全局枚举 54,432 种组合，一秒就能算出“多拿 1 盘开心果碱水结凑准 2,200 元，立减 120 元后实付 2,080 元反而净省 36 元”的最优解。 首轮核对：剔除第 07 款冰博克冷萃奶油泡芙（三楼签到区无冷柜且限常温手提）；周日版（128+4=132 个下限）最低实付 2,044 元；周一版（131+4=135 个下限）全局唯一最低实付 2,080 元（6 款常温全齐共 136 个，原价 2,200 元立减 120 元），并生成锁单微信草稿。追问核对：① 取消满减退回 5 款组合实付 2,116 元（少拿开心果碱水结反而多花 36 元）；② 恢复满减且机动留量改为 +1（下限 132 个）最低回落至 2,044 元。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 05 组</span>
+          <span class="skill-tag">非结构化约束提取 + 多维整数寻优</span>
+        </div>
+        <div class="act-row"><span class="act-pill"><b>A 幕 · 首轮</b> · 00:54 – 02:56（2A2–2A3 茶歇全局寻优）</span><span class="act-pill"><b>A 幕 · 追问</b> · 02:56 – 04:54（2A4 取消满减敏感度对照）</span><span class="act-pill"><b>D 幕 · 回查</b> · 22:51 – 23:46（2D2 首尾证据复查）</span></div>
+        <h2>七款点心三种盒规还要顾忌口和满减，怎么凑出不浪费的最低价？</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>店长给的 7 款点心混着冷藏限制、6/8/10 三种整盒规格、咸甜素食无坚果 5 条硬指标，外加“满 2,200 元立减 120 元”阶梯优惠。先剔除现场无冷柜无法存放的冷萃泡芙，对剩余 6 款编写全局组合枚举求出实付最低价（2,080 元）；再追问测算“取消 120 元满减”与“机动留量收紧为 +1”的敏感度差异，揭开“少拿 1 款点心反而多花 36 元”的原因。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">01:42 – 02:56（A 幕 · 2A3 首轮指令与寻优结果）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-05" aria-label="复制第 05 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-05">读取「05 采购和对账/巷口七号_小满确认留单.md」「02 场地/转发_西门进场与安保补充_1227.md」中的茶歇规定，并从「交付/03/锁桌明细.csv」和「交付/04/周一明细.csv」读取周日与周一两版真实确认出席人数与素食人数。
+
+请先核查店长给的 7 款产品里哪一款违反了场地确认书与补充邮件的现场存放条件必须直接排除；再对剩余合规款式编写完整组合枚举程序，分别求出【周日锁桌人数版】与【周一最终人数版】满足小满全部五条硬指标（总份数区间、最少入选品类数、招牌保底盘数、咸口占比与牛肉款下限、全素份数与无坚果占比）且计入“满 2,200 元立减 120 元”阶梯优惠后的【实付最低价】方案。
+
+交付到「交付/05/」：
+· 「茶歇寻优对比.xlsx」：列出周日最优解、周一最优解、每款的盘/盒/袋数、折合总个数、富余个数、各项比例达标验算表，以及排名前十的近似可行组合对比（让我看清周一为什么要故意凑满减）。
+· 「发阿岚核单微信草稿.md」：按周一最优方案生成小满 11:00 前能直接发给店长阿岚锁单的准确明细、南门交接时刻、接货人与开票结算说明。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">02:56 – 04:54（A 幕 · 2A4 同对话敏感度追问）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-05" aria-label="复制第 05 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-05">保持周一出席人数和其他五条配比硬约束一字不改，在「茶歇寻优对比.xlsx」新增一页敏感度对照，测算两个问题：
+1. 假如店里年底取消了“满 2,200 元立减 120 元”活动，周一最省钱的买法会变成哪几个数字？实付总价反而比刚才凑满减贵了多少、少了哪款点心？
+2. 在恢复满减的前提下，如果把“额外加 4 个机动留量”收紧成“只加 1 个机动留量”，周一最低实付价能降到多少？保留正式下单方案不变。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>两款点心做除法心算就能搞定，但 7 款产品叠加冷藏排除项、3 种盒规、5 道配比线和满 2,200 减 120 的非线性跳变，手工凑单极易卡在 2,116 元错失满减。让 AI 先排雷再全局枚举 54,432 种组合，一秒就能算出“多拿 1 盘开心果碱水结凑准 2,200 元，立减 120 元后实付 2,080 元反而净省 36 元”的最优解。</p>
+          <p><b>实操核对要点：</b>首轮核对：剔除第 07 款冰博克冷萃奶油泡芙（三楼签到区无冷柜且限常温手提）；周日版（128+4=132 个下限）最低实付 2,044 元；周一版（131+4=135 个下限）全局唯一最低实付 2,080 元（6 款常温全齐共 136 个，原价 2,200 元立减 120 元），并生成锁单微信草稿。追问核对：① 取消满减退回 5 款组合实付 2,116 元（少拿开心果碱水结反而多花 36 元）；② 恢复满减且机动留量改为 +1（下限 132 个）最低回落至 2,044 元。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-05p" data-acts="B" data-search="05+ 第 05+ 组 前五组一条指令跑半小时？不改提示词，用 agents.md 立下并行与单脚本规矩 真实踩坑复盘 + agents.md 常驻并行规矩 前 5 组任务虽然算对了，但 ai 每次拆成十来条零碎命令反复试探，还在终端逐行刷屏打印整张原表，导致单条指令动辄跑半小时。不靠把后面的业务提示词越写越长，直接在项目根目录建立每次新对话自动生效的《agents.md》，立下并行子代理、单脚本批处理与极简终端输出规矩。 前五组任务结果算对了，但暴露了一个严重的效率问题：每次你都拆成十来条零碎命令反复试探，还在终端逐行打印整张原表，导致单条指令动辄跑三十分钟。
+
+请在当前项目根目录新建（或覆盖更新）codex 每次开新对话都会自动加载的「agents.md」，保持后面业务提示词一个字不用改也能提速，写清四条硬规矩：
+1. 多子代理并行分工（parallel subagents）：遇到两份及以上互不依赖的交付文件或多组数据独立溯源时，主线程一次快读锁死共享基准后，优先调用并行子代理（subagents）同时分头执行，严禁排成单线程串行长队。
+2. 单脚本批处理（禁止挤牙膏跑命令）：把全部原件读取、数据计算、多文件写出与所有检查项合并写进同一个 python 脚本一次性执行完毕，将单轮工具调用压在 1 至 3 轮以内。
+3. 极简终端输出（防上下文膨胀）：脚本终端只打印关键汇总结论和出错的单元格/异常记录，严禁分多条命令或在终端逐行打印整张原表、全量流水及长篇网页源码。
+4. 保持 01–08 原始目录只读不改，导出 csv 统一用 utf-8-sig 编码防 excel 乱码，业务事实继续对齐同级「项目口径.md」。 我刚在项目里点开了新对话准备处理后续财务与现场排程。在正式开始前，请用三句话简短复述你从根目录「agents.md」自动读到的三条执行提速规矩，确认后续任务都会按此方式运行。 遇到 ai 干活慢，普通人第一反应往往是在每条提示词后面反复叠甲写保证书；更省心的做法是利用工具原生识别的根目录《agents.md》，一次性改掉它“单线程排队、挤牙膏跑命令、刷屏打全表”的习惯，后面所有业务提示词 1 个字不改也能在新对话自动提速。 首轮核对项目根目录生成《agents.md》，包含 4 条硬规矩：① 独立任务优先派并行子代理（subagents）分头执行；② 读取、计算、写出与自检合并进单个 python 脚本一次性跑完（工具调用压在 1–3 轮内）；③ 终端只打关键汇总与异常单元格；④ 01–08 原始目录只读，导出 csv 统一用 utf-8-sig 编码。追问开新对话后，确认 ai 无需提醒即可准确用 3 句话复述出这 3 条提速规矩。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 05+ 组</span>
+          <span class="skill-tag">真实踩坑复盘 + AGENTS.md 常驻并行规矩</span>
+        </div>
+        <div class="act-row"><span class="act-pill"><b>B 幕 · 首轮</b> · 04:56 – 06:35（2B1 根目录立 AGENTS.md 规矩）</span><span class="act-pill"><b>B 幕 · 追问</b> · 06:35 – 07:06（2B1 新对话 3 句话复述验通）</span></div>
+        <h2>前五组一条指令跑半小时？不改提示词，用 AGENTS.md 立下并行与单脚本规矩</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>前 5 组任务虽然算对了，但 AI 每次拆成十来条零碎命令反复试探，还在终端逐行刷屏打印整张原表，导致单条指令动辄跑半小时。不靠把后面的业务提示词越写越长，直接在项目根目录建立每次新对话自动生效的《AGENTS.md》，立下并行子代理、单脚本批处理与极简终端输出规矩。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">05:28 – 06:35（B 幕 · 2B1 写入常驻提速规矩）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-05p" aria-label="复制第 05+ 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-05p">前五组任务结果算对了，但暴露了一个严重的效率问题：每次你都拆成十来条零碎命令反复试探，还在终端逐行打印整张原表，导致单条指令动辄跑三十分钟。
+
+请在当前项目根目录新建（或覆盖更新）Codex 每次开新对话都会自动加载的「AGENTS.md」，保持后面业务提示词一个字不用改也能提速，写清四条硬规矩：
+1. 多子代理并行分工（Parallel Subagents）：遇到两份及以上互不依赖的交付文件或多组数据独立溯源时，主线程一次快读锁死共享基准后，优先调用并行子代理（Subagents）同时分头执行，严禁排成单线程串行长队。
+2. 单脚本批处理（禁止挤牙膏跑命令）：把全部原件读取、数据计算、多文件写出与所有检查项合并写进同一个 Python 脚本一次性执行完毕，将单轮工具调用压在 1 至 3 轮以内。
+3. 极简终端输出（防上下文膨胀）：脚本终端只打印关键汇总结论和出错的单元格/异常记录，严禁分多条命令或在终端逐行打印整张原表、全量流水及长篇网页源码。
+4. 保持 01–08 原始目录只读不改，导出 CSV 统一用 utf-8-sig 编码防 Excel 乱码，业务事实继续对齐同级「项目口径.md」。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">06:35 – 07:06（B 幕 · 2B1 新对话自动读取复述）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-05p" aria-label="复制第 05+ 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-05p">我刚在项目里点开了新对话准备处理后续财务与现场排程。在正式开始前，请用三句话简短复述你从根目录「AGENTS.md」自动读到的三条执行提速规矩，确认后续任务都会按此方式运行。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>遇到 AI 干活慢，普通人第一反应往往是在每条提示词后面反复叠甲写保证书；更省心的做法是利用工具原生识别的根目录《AGENTS.md》，一次性改掉它“单线程排队、挤牙膏跑命令、刷屏打全表”的习惯，后面所有业务提示词 1 个字不改也能在新对话自动提速。</p>
+          <p><b>实操核对要点：</b>首轮核对项目根目录生成《AGENTS.md》，包含 4 条硬规矩：① 独立任务优先派并行子代理（Subagents）分头执行；② 读取、计算、写出与自检合并进单个 Python 脚本一次性跑完（工具调用压在 1–3 轮内）；③ 终端只打关键汇总与异常单元格；④ 01–08 原始目录只读，导出 CSV 统一用 utf-8-sig 编码。追问开新对话后，确认 AI 无需提醒即可准确用 3 句话复述出这 3 条提速规矩。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-06" data-acts="B" data-search="06 第 06 组 48 条采购记录混着 68 条公司银行流水，离九万红线到底差多少？ 全盘混杂流水剥离 + 冻结时点预算桥接 站在 12 月 28 日周一上午 10:00 冻结预算：从 48 条列名不一、含重导与撤销项的采购记录以及公司全盘 68 条月度网银流水中，按“本次年会关联单据号 + 银行已付状态”剥离真账，查清离 90,000 元批复红线差多少；发现超支后严禁冲改主表，另建工作表枚举周一 12:00 前允许无损退改的全部组合。 站在【12 月 28 日周一上午 10:00】做拍板前预算冻结（严禁偷用 28 日晚及 29、30 日的事后文件）。
+读取「05 采购和对账/」下全部五份文件、「02 场地/云汀汇_执行确认书_1226.pdf」第 2 页，以及前面核准的周日/周一人数与「交付/05/茶歇寻优对比.xlsx」两版茶歇最优价。
+
+注意两处真实财务陷阱：
+1. 两批采购导出表（各 24 条，合计 48 条记录）列名不同且有翻页重导、已撤销项、未启用备选项，还混入了日常行政和客户项目的非年会采购单——请按（单号+行号）取最新状态，精准剥离非年会单据与备选单据。
+2. 出纳导出的《出纳_银行回单索引_1227.csv》是公司 12 月下旬全盘 68 条网银流水，里面既有社保物业差旅，更有叠印工坊、启声舞美、弦外影像、拾光花房、一尺礼物、顺程车队在其他商业项目或日常行政上的打款！必须严格按本次年会关联单据号勾稽，且只认截至 27 日银行“已付”状态（退回与待复核不计入已付；云汀汇 12,000 元餐饮订金只抵待付尾款，绝不重复计入总成本或二次扣减）。
+
+交付「交付/06/预算桥接.xlsx」与一页可视化「交付/06/预算瀑布图.html」：并排列出周日锁桌版、周一预计开足 14 桌版、90,000 元批复上限、各年会供应商应付/已付/待付尾款，以及被剥离的非年会单据与备选清单，用瀑布桥接图指明周一比周日多出的钱具体来自哪两项。 不修改「预算桥接.xlsx」主表账目，另建“周一午前无损减项试算”工作表：
+根据财务群郭然核实的合同死线，把 12 月 28 日中午 12:00 前允许无损退改的项目做全组合枚举，逐行算出每种退法能省多少钱、退完后总预算还超（或剩）90,000 元红线多少。如果把所有能无损撤掉的项全砍光依然超标，直接给何总拟两句必须二选一拍板的准话。 真实办公里出纳导出的都是全公司月度流水，同一个供应商名下还挂着其他商业项目或日常行政打款。锁死“关联单据号 + 截至 27 日银行已付 + 餐饮订金只抵尾款不二次扣成本”三条准绳才能把浑水洗清；超预算时锁死主表只读、另开试算页，则是财务对账最关键的防改账底线。 首轮核对：剥离非年会采购 3 笔（4,130 元）、已撤销 4 笔（3,850 元）、未启用备选 4 笔（6,920 元），确认年会外采合计 38,380 元；周日 13 桌总预算 88,264 元，周一 14 桌总预算 91,980 元（增量来自加 1 桌餐费 +3,680 元与茶歇 +36 元，共 +3,716 元）；68 笔网银流水中剥出年会已付 7 笔共 28,400 元，待付尾款 63,580 元。追问核对：主表未动，新增试算页枚举海报覆膜（420 元）与两对迎宾花（1,360 元，300 元锁材预付退回属现金回收不减采购成本）全部组合，极限全砍省 1,780 元后仍需 90,200 元，超 90,000 元红线 200 元。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 06 组</span>
+          <span class="skill-tag">全盘混杂流水剥离 + 冻结时点预算桥接</span>
+        </div>
+        <div class="act-row"><span class="act-pill"><b>B 幕 · 首轮</b> · 07:06 – 10:02（2B2 剥离混杂流水与预算桥接）</span><span class="act-pill"><b>B 幕 · 追问</b> · 10:02 – 12:04（2B3 周一午前无损减项试算）</span></div>
+        <h2>48 条采购记录混着 68 条公司银行流水，离九万红线到底差多少？</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>站在 12 月 28 日周一上午 10:00 冻结预算：从 48 条列名不一、含重导与撤销项的采购记录以及公司全盘 68 条月度网银流水中，按“本次年会关联单据号 + 银行已付状态”剥离真账，查清离 90,000 元批复红线差多少；发现超支后严禁冲改主表，另建工作表枚举周一 12:00 前允许无损退改的全部组合。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">08:17 – 10:02（B 幕 · 2B2 冻结时点对账与瀑布图）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-06" aria-label="复制第 06 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-06">站在【12 月 28 日周一上午 10:00】做拍板前预算冻结（严禁偷用 28 日晚及 29、30 日的事后文件）。
+读取「05 采购和对账/」下全部五份文件、「02 场地/云汀汇_执行确认书_1226.pdf」第 2 页，以及前面核准的周日/周一人数与「交付/05/茶歇寻优对比.xlsx」两版茶歇最优价。
+
+注意两处真实财务陷阱：
+1. 两批采购导出表（各 24 条，合计 48 条记录）列名不同且有翻页重导、已撤销项、未启用备选项，还混入了日常行政和客户项目的非年会采购单——请按（单号+行号）取最新状态，精准剥离非年会单据与备选单据。
+2. 出纳导出的《出纳_银行回单索引_1227.csv》是公司 12 月下旬全盘 68 条网银流水，里面既有社保物业差旅，更有叠印工坊、启声舞美、弦外影像、拾光花房、一尺礼物、顺程车队在其他商业项目或日常行政上的打款！必须严格按本次年会关联单据号勾稽，且只认截至 27 日银行“已付”状态（退回与待复核不计入已付；云汀汇 12,000 元餐饮订金只抵待付尾款，绝不重复计入总成本或二次扣减）。
+
+交付「交付/06/预算桥接.xlsx」与一页可视化「交付/06/预算瀑布图.html」：并排列出周日锁桌版、周一预计开足 14 桌版、90,000 元批复上限、各年会供应商应付/已付/待付尾款，以及被剥离的非年会单据与备选清单，用瀑布桥接图指明周一比周日多出的钱具体来自哪两项。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">10:37 – 12:04（B 幕 · 2B3 只读主表另开减项试算）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-06" aria-label="复制第 06 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-06">不修改「预算桥接.xlsx」主表账目，另建“周一午前无损减项试算”工作表：
+根据财务群郭然核实的合同死线，把 12 月 28 日中午 12:00 前允许无损退改的项目做全组合枚举，逐行算出每种退法能省多少钱、退完后总预算还超（或剩）90,000 元红线多少。如果把所有能无损撤掉的项全砍光依然超标，直接给何总拟两句必须二选一拍板的准话。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>真实办公里出纳导出的都是全公司月度流水，同一个供应商名下还挂着其他商业项目或日常行政打款。锁死“关联单据号 + 截至 27 日银行已付 + 餐饮订金只抵尾款不二次扣成本”三条准绳才能把浑水洗清；超预算时锁死主表只读、另开试算页，则是财务对账最关键的防改账底线。</p>
+          <p><b>实操核对要点：</b>首轮核对：剥离非年会采购 3 笔（4,130 元）、已撤销 4 笔（3,850 元）、未启用备选 4 笔（6,920 元），确认年会外采合计 38,380 元；周日 13 桌总预算 88,264 元，周一 14 桌总预算 91,980 元（增量来自加 1 桌餐费 +3,680 元与茶歇 +36 元，共 +3,716 元）；68 笔网银流水中剥出年会已付 7 笔共 28,400 元，待付尾款 63,580 元。追问核对：主表未动，新增试算页枚举海报覆膜（420 元）与两对迎宾花（1,360 元，300 元锁材预付退回属现金回收不减采购成本）全部组合，极限全砍省 1,780 元后仍需 90,200 元，超 90,000 元红线 200 元。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-07" data-acts="C" data-search="07 第 07 组 别每次都拿厚 pdf 和 word 硬喂 ai：转成轻量 markdown 底本，省下九成体积与额度 厚 pdf 与 word 转轻量 markdown 省九成额度 手头 4 页场地确认书 pdf（约 267 kb）和导演碰头会 word 纪要每次开新对话重读既慢又费额度，且主合同后面还跟着 6 封拉锯补充邮件。先把 pdf 与 word 无损转为轻量 markdown 底本并核算体积缩减比例，再把补充邮件里正式生效的变更合并为一页带出处标签的《场地现行有效规则一页底本.md》。 日常办公手头常有几十页的合同手册 pdf 和会议纪要 word 文档，每次开新对话都重新读取原件既慢又白白消耗免费额度。
+
+请读取「02 场地/云汀汇_执行确认书_1226.pdf」和「04 舞台/1225_导演碰头会_小禾速记.docx」，把它们分别转换成结构清晰、以后任何新对话都能秒读的轻量底本「交付/07/场地确认书_省额度底本.md」与「交付/07/导演碰头会_省额度底本.md」：
+1. 完整保留原 pdf 四页的全部正文、交付节点表、餐饮计费表、进场时段表与页码分隔标记，以及 word 纪要里的各章节要点与待定卡点，关键数字与时刻加粗，不漏任何限制条款。
+2. 转换完成后，直接对比两份原文件与新生成的两份 `.md` 底本的实际字节体积（kb），算出各自体积缩小了百分之多少，并在终端简要打印对比表。 实际工作里主合同签完后常跟着一串补充邮件，来回翻两份文件最容易看漏哪条旧规矩已经改了。
+请读取「02 场地/转发_西门进场与安保补充_1227.md」，把邮件里正式书面变更或澄清的条款直接合并进刚才的轻量底本，输出一份几 kb 的「交付/07/场地现行有效规则一页底本.md」：每条规则后面标明“维持确认书第 x 页”或“已按 12/27 补充邮件更新”（被驳回的提议勿混入有效规则），以后所有新对话只读这一份轻量底本就能秒查准话。 这是日常高频查合同、手册最省额度的起手式：两百多 kb 的富格式文档转成结构化 markdown 后只有约 7.8 kb，体积缩小约 97%；再把主合同与补充邮件合为一页并逐条标明“维持确认书第 x 页”或“已按 12/27 补充邮件更新”，既剔除了被驳回的提议，又免去后续跨文件来回翻找看漏新规。 首轮核对两份 `.md` 底本完整保留原 pdf 4 页正文、3 张计费/进场表格、页码分隔及 word 纪要待定卡点，确认书体积从 266.67 kb 降至 7.79 kb（缩减 97.08%）。追问核对《场地现行有效规则一页底本.md》：西门主进场 13:30–14:10、二段轻软装补进 14:40–15:10、雨棚净高 2.8 米限高、15 张工作车免停券、10:30 内部收齐与 12:00 报酒店西门双节点均带出处标签合并到位，被驳回的 13:00 提前卸货与走南门请求未混入现行规则。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 07 组</span>
+          <span class="skill-tag">厚 PDF 与 Word 转轻量 Markdown 省九成额度</span>
+        </div>
+        <div class="act-row"><span class="act-pill"><b>C 幕 · 首轮</b> · 12:06 – 13:19（2C1 PDF/Word 转轻量 Markdown 底本）</span><span class="act-pill"><b>C 幕 · 追问</b> · 13:19 – 13:58（2C1 合并 6 封补充邮件为一页有效规则）</span></div>
+        <h2>别每次都拿厚 PDF 和 Word 硬喂 AI：转成轻量 Markdown 底本，省下九成体积与额度</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>手头 4 页场地确认书 PDF（约 267 KB）和导演碰头会 Word 纪要每次开新对话重读既慢又费额度，且主合同后面还跟着 6 封拉锯补充邮件。先把 PDF 与 Word 无损转为轻量 Markdown 底本并核算体积缩减比例，再把补充邮件里正式生效的变更合并为一页带出处标签的《场地现行有效规则一页底本.md》。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">12:40 – 13:19（C 幕 · 2C1 文档无损瘦身与体积对比）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-07" aria-label="复制第 07 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-07">日常办公手头常有几十页的合同手册 PDF 和会议纪要 Word 文档，每次开新对话都重新读取原件既慢又白白消耗免费额度。
+
+请读取「02 场地/云汀汇_执行确认书_1226.pdf」和「04 舞台/1225_导演碰头会_小禾速记.docx」，把它们分别转换成结构清晰、以后任何新对话都能秒读的轻量底本「交付/07/场地确认书_省额度底本.md」与「交付/07/导演碰头会_省额度底本.md」：
+1. 完整保留原 PDF 四页的全部正文、交付节点表、餐饮计费表、进场时段表与页码分隔标记，以及 Word 纪要里的各章节要点与待定卡点，关键数字与时刻加粗，不漏任何限制条款。
+2. 转换完成后，直接对比两份原文件与新生成的两份 `.md` 底本的实际字节体积（KB），算出各自体积缩小了百分之多少，并在终端简要打印对比表。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">13:19 – 13:58（C 幕 · 2C1 合并补充邮件并逐条标出处）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-07" aria-label="复制第 07 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-07">实际工作里主合同签完后常跟着一串补充邮件，来回翻两份文件最容易看漏哪条旧规矩已经改了。
+请读取「02 场地/转发_西门进场与安保补充_1227.md」，把邮件里正式书面变更或澄清的条款直接合并进刚才的轻量底本，输出一份几 KB 的「交付/07/场地现行有效规则一页底本.md」：每条规则后面标明“维持确认书第 X 页”或“已按 12/27 补充邮件更新”（被驳回的提议勿混入有效规则），以后所有新对话只读这一份轻量底本就能秒查准话。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>这是日常高频查合同、手册最省额度的起手式：两百多 KB 的富格式文档转成结构化 Markdown 后只有约 7.8 KB，体积缩小约 97%；再把主合同与补充邮件合为一页并逐条标明“维持确认书第 X 页”或“已按 12/27 补充邮件更新”，既剔除了被驳回的提议，又免去后续跨文件来回翻找看漏新规。</p>
+          <p><b>实操核对要点：</b>首轮核对两份 `.md` 底本完整保留原 PDF 4 页正文、3 张计费/进场表格、页码分隔及 Word 纪要待定卡点，确认书体积从 266.67 KB 降至 7.79 KB（缩减 97.08%）。追问核对《场地现行有效规则一页底本.md》：西门主进场 13:30–14:10、二段轻软装补进 14:40–15:10、雨棚净高 2.8 米限高、15 张工作车免停券、10:30 内部收齐与 12:00 报酒店西门双节点均带出处标签合并到位，被驳回的 13:00 提前卸货与走南门请求未混入现行规则。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-08" data-acts="C" data-search="08 第 08 组 提示词写不全别硬憋：加一句“先反问我 4 个关键问题”，让 ai 主动帮你排雷 反向提问法（让 ai 先反问你补齐盲区） 次日下午 16:00–17:00 只有 60 分钟舞台联排，需给男女主持人准备暗光舞台好用的手卡和一小时走台单，但舞台群里散落着嘉宾迟到调序、候补节目封存和音视频缺件。首轮先叫停生成成品，让 ai 站在现场导演视角提出最核心的 4 个确认问题并附群聊依据；次轮逐条拍板后再一次生成两份独立手卡与联排缺件单。 明晚年会由林悦和周宇航搭档主持，明天下午 16:00–17:00 只有 60 分钟舞台联排时间，我需要给主持人准备上台手卡和一份一小时联排走台单。
+
+先别直接生成任何成品文件！请先快速阅读「04 舞台/12月26日_节目申报汇总.csv」、「交付/07/导演碰头会_省额度底本.md」（或「04 舞台/1225_导演碰头会_小禾速记.docx」）以及「04 舞台/12月28日_舞台群_改动.md」，站在现场导演视角帮我审视：要做出真正能在暗光舞台上顺手好用的手卡和联排单，有哪些关键变动或版式决定必须先找我拍板？请只向我提出最核心的 4 个确认问题，并在每题后面附上你在群记录里查到的建议做法，等我回复拍板后再动手生成。 全部按你在群记录里核出的导演与主持定稿拍板：
+1. 手卡按林悦要求拆成男女主持各自独立的大字分角卡，绝不塞一张十几列的大总表；
+2. 中场因陈嘉宁 19:50 才赶回侧台，顺序按 b02 → b03 连演、再接 b01 → b04，严守 19:00–19:35 与 20:20–20:40 两个走菜窗口不占道（a04 按改后 8 分钟排）；
+3. d01、d02、d03 三个候补节目全部封存，绝不印上手卡和走台单；
+4. 老秦还没收齐或待核的 3 项音视频件单列“联排前待签收核对栏”，留空不代签。
+现在请把支持 a4 浅底打印的「交付/08/林悦_独立手卡.html」「交付/08/周宇航_独立手卡.html」和「交付/08/一小时联排走台与缺件单.html」生成出来。 需求交代不全时一上来就让 ai 直接写稿，拿到的往往是脱离现场的空泛模板。加一句“先别直接生成成品，先对照资料向我提出 4 个最核心的确认问题”，就能把 ai 从盲猜执行者变成主动替你排查版式、动线和缺件盲区的副导演。 首轮确认 ai 未抢跑写文件，精准抛出 4 个带群聊出处的问题：① 男女主持独立大字分角卡而非大总表；② 陈嘉宁 19:50 赶回引发中场 b02→b03 前移并避开两段走菜窗口；③ d01–d03 候补节目封存不印上手卡；④ 老秦未收齐的 3 项音视频件单列待签收栏。次轮拍板后核对《林悦_独立手卡.html》《周宇航_独立手卡.html》与《一小时联排走台与缺件单.html》，确认 a4 浅底清爽可读、无候补节目混入、3 项缺件留空不代签。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 08 组</span>
+          <span class="skill-tag">反向提问法（让 AI 先反问你补齐盲区）</span>
+        </div>
+        <div class="act-row"><span class="act-pill"><b>C 幕 · 首轮</b> · 13:58 – 15:00（2C2 叫停抢跑：先提 4 个关键确认问题）</span><span class="act-pill"><b>C 幕 · 追问</b> · 15:00 – 16:13（2C2 四题拍板生成独立手卡与走台缺件单）</span></div>
+        <h2>提示词写不全别硬憋：加一句“先反问我 4 个关键问题”，让 AI 主动帮你排雷</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>次日下午 16:00–17:00 只有 60 分钟舞台联排，需给男女主持人准备暗光舞台好用的手卡和一小时走台单，但舞台群里散落着嘉宾迟到调序、候补节目封存和音视频缺件。首轮先叫停生成成品，让 AI 站在现场导演视角提出最核心的 4 个确认问题并附群聊依据；次轮逐条拍板后再一次生成两份独立手卡与联排缺件单。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">14:25 – 15:00（C 幕 · 2C2 反向提问补齐现场盲区）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-08" aria-label="复制第 08 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-08">明晚年会由林悦和周宇航搭档主持，明天下午 16:00–17:00 只有 60 分钟舞台联排时间，我需要给主持人准备上台手卡和一份一小时联排走台单。
+
+先别直接生成任何成品文件！请先快速阅读「04 舞台/12月26日_节目申报汇总.csv」、「交付/07/导演碰头会_省额度底本.md」（或「04 舞台/1225_导演碰头会_小禾速记.docx」）以及「04 舞台/12月28日_舞台群_改动.md」，站在现场导演视角帮我审视：要做出真正能在暗光舞台上顺手好用的手卡和联排单，有哪些关键变动或版式决定必须先找我拍板？请只向我提出最核心的 4 个确认问题，并在每题后面附上你在群记录里查到的建议做法，等我回复拍板后再动手生成。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">15:00 – 16:13（C 幕 · 2C2 拍板输出分角手卡与联排单）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-08" aria-label="复制第 08 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-08">全部按你在群记录里核出的导演与主持定稿拍板：
+1. 手卡按林悦要求拆成男女主持各自独立的大字分角卡，绝不塞一张十几列的大总表；
+2. 中场因陈嘉宁 19:50 才赶回侧台，顺序按 B02 → B03 连演、再接 B01 → B04，严守 19:00–19:35 与 20:20–20:40 两个走菜窗口不占道（A04 按改后 8 分钟排）；
+3. D01、D02、D03 三个候补节目全部封存，绝不印上手卡和走台单；
+4. 老秦还没收齐或待核的 3 项音视频件单列“联排前待签收核对栏”，留空不代签。
+现在请把支持 A4 浅底打印的「交付/08/林悦_独立手卡.html」「交付/08/周宇航_独立手卡.html」和「交付/08/一小时联排走台与缺件单.html」生成出来。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>需求交代不全时一上来就让 AI 直接写稿，拿到的往往是脱离现场的空泛模板。加一句“先别直接生成成品，先对照资料向我提出 4 个最核心的确认问题”，就能把 AI 从盲猜执行者变成主动替你排查版式、动线和缺件盲区的副导演。</p>
+          <p><b>实操核对要点：</b>首轮确认 AI 未抢跑写文件，精准抛出 4 个带群聊出处的问题：① 男女主持独立大字分角卡而非大总表；② 陈嘉宁 19:50 赶回引发中场 B02→B03 前移并避开两段走菜窗口；③ D01–D03 候补节目封存不印上手卡；④ 老秦未收齐的 3 项音视频件单列待签收栏。次轮拍板后核对《林悦_独立手卡.html》《周宇航_独立手卡.html》与《一小时联排走台与缺件单.html》，确认 A4 浅底清爽可读、无候补节目混入、3 项缺件留空不代签。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-09" data-acts="C" data-search="09 第 09 组 别只给主管发密密麻麻的 excel：一句话把汇总表变成带筛选器的数据仪表板 杂乱表格一键变交互式筛选数据看板 把 150 多行员工参会明细大表直接发给各部门组长既难读又得自己拉透视表。用清洗好的参会明细生成单文件离线《参会数据交互看板.html》（4 张指标卡 + 2 张纯本地图表 + 部门/忌口/席位/姓名四维实时联动筛选，指定暖纸浅底配色）；再追问增加“只看有饮食忌口人员”开关与带 utf-8 bom 编码的一键导出 csv 按钮。 前面我们已经把八个部门杂乱的报名表清洗汇总好了（优先读取「交付/04/周一明细.csv」，若未生成则读「交付/03/锁桌明细.csv」）。如果直接把一百多行的表格发给主管或协作组，对方想看某个部门来了多少人、有哪些忌口还得自己拉透视表。
+
+请用这份员工参会明细数据，在「交付/09/参会数据交互看板.html」做一个双击就能在浏览器离线打开的数据仪表板（dashboard）：
+1. 顶部放 4 张核心指标卡：在册总人数、确认到场人数、特殊饮食餐签总人数、愿意参加抽奖人数。
+2. 中间做两张纯本地代码绘制的可视化图表（不依赖外网库）：【八个部门确认到场 vs 请假人数横向对比图】与【四种餐饮需求（常规 / 去海鲜 / 免辣 / 素食）占比分布图】。
+3. 图表下方配交互筛选栏与人员明细表：支持【按部门下拉筛选】【按餐饮忌口一键切换】【按席位需求（侧台/外侧/普通）筛选】以及【输入姓名实时搜索】——切换任意筛选条件时，上方指标卡数字、图表高亮与下方名单必须实时联动更新！版面采用清爽耐看的暖纸浅底配色，不要黑底霓虹风。 各部门组长看完看板后，都想只把自己组确认到场的名单（特别是带特殊饮食忌口或特殊席位的同事）单独导出来发小群核对。
+请在「交付/09/参会数据交互看板.html」筛选栏旁边增加两个实用控件：① 一个【只看有饮食忌口人员】快捷开关；② 一个【导出当前筛选结果为 csv】按钮（带 utf-8 bom 编码，保证下载后在 windows 双击进 excel 中文零乱码）。 “干净 csv → 单文件离线交互看板”是日常交月报、管活动名单、给协作组发台账最省事的做法：无需搭服务器也不依赖外网图表库，双击浏览器就能按部门和忌口交叉隔离重名员工；补上 utf-8 bom 编码导出后，windows 下用 excel 直接双击打开中文也零乱码。 首轮离线打开《参会数据交互看板.html》，核对在册 152 人、周一确认到场 131 人、抽奖 122 人；切换“空间设计”组再搜重名员工显示 0 命中（两位重名分别在品牌设计与客户部，互不串门），且指标卡、图表与明细表实时联动。追问核对新增【只看有饮食忌口人员】开关与【导出当前筛选结果为 csv】按钮，导出的 csv 用 excel 打开表头、筛选范围一致且中文无乱码。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 09 组</span>
+          <span class="skill-tag">杂乱表格一键变交互式筛选数据看板</span>
+        </div>
+        <div class="act-row"><span class="act-pill"><b>C 幕 · 首轮</b> · 16:13 – 17:35（2C3 明细表一键变离线交互数据看板）</span><span class="act-pill"><b>C 幕 · 追问</b> · 17:35 – 18:13（2C3 加饮食忌口快捷开关与 BOM 防乱码导出）</span></div>
+        <h2>别只给主管发密密麻麻的 Excel：一句话把汇总表变成带筛选器的数据仪表板</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>把 150 多行员工参会明细大表直接发给各部门组长既难读又得自己拉透视表。用清洗好的参会明细生成单文件离线《参会数据交互看板.html》（4 张指标卡 + 2 张纯本地图表 + 部门/忌口/席位/姓名四维实时联动筛选，指定暖纸浅底配色）；再追问增加“只看有饮食忌口人员”开关与带 UTF-8 BOM 编码的一键导出 CSV 按钮。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">16:25 – 17:35（C 幕 · 2C3 四卡双图与四维实时联动筛选）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-09" aria-label="复制第 09 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-09">前面我们已经把八个部门杂乱的报名表清洗汇总好了（优先读取「交付/04/周一明细.csv」，若未生成则读「交付/03/锁桌明细.csv」）。如果直接把一百多行的表格发给主管或协作组，对方想看某个部门来了多少人、有哪些忌口还得自己拉透视表。
+
+请用这份员工参会明细数据，在「交付/09/参会数据交互看板.html」做一个双击就能在浏览器离线打开的数据仪表板（Dashboard）：
+1. 顶部放 4 张核心指标卡：在册总人数、确认到场人数、特殊饮食餐签总人数、愿意参加抽奖人数。
+2. 中间做两张纯本地代码绘制的可视化图表（不依赖外网库）：【八个部门确认到场 vs 请假人数横向对比图】与【四种餐饮需求（常规 / 去海鲜 / 免辣 / 素食）占比分布图】。
+3. 图表下方配交互筛选栏与人员明细表：支持【按部门下拉筛选】【按餐饮忌口一键切换】【按席位需求（侧台/外侧/普通）筛选】以及【输入姓名实时搜索】——切换任意筛选条件时，上方指标卡数字、图表高亮与下方名单必须实时联动更新！版面采用清爽耐看的暖纸浅底配色，不要黑底霓虹风。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">17:35 – 18:13（C 幕 · 2C3 忌口快筛与 UTF-8 BOM 导出 CSV）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-09" aria-label="复制第 09 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-09">各部门组长看完看板后，都想只把自己组确认到场的名单（特别是带特殊饮食忌口或特殊席位的同事）单独导出来发小群核对。
+请在「交付/09/参会数据交互看板.html」筛选栏旁边增加两个实用控件：① 一个【只看有饮食忌口人员】快捷开关；② 一个【导出当前筛选结果为 CSV】按钮（带 UTF-8 BOM 编码，保证下载后在 Windows 双击进 Excel 中文零乱码）。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>“干净 CSV → 单文件离线交互看板”是日常交月报、管活动名单、给协作组发台账最省事的做法：无需搭服务器也不依赖外网图表库，双击浏览器就能按部门和忌口交叉隔离重名员工；补上 UTF-8 BOM 编码导出后，Windows 下用 Excel 直接双击打开中文也零乱码。</p>
+          <p><b>实操核对要点：</b>首轮离线打开《参会数据交互看板.html》，核对在册 152 人、周一确认到场 131 人、抽奖 122 人；切换“空间设计”组再搜重名员工显示 0 命中（两位重名分别在品牌设计与客户部，互不串门），且指标卡、图表与明细表实时联动。追问核对新增【只看有饮食忌口人员】开关与【导出当前筛选结果为 CSV】按钮，导出的 CSV 用 Excel 打开表头、筛选范围一致且中文无乱码。</p>
+        </div>
+      </details>
+    </article>
+    <article class="prompt-card" id="p-10" data-acts="C,D" data-search="10 第 10 组 把一个 ai 当三人小组使：派 3 个子代理同时排查多份资料，合出一页岗位避坑卡 多子代理并行分拣多路资料出《一页纸岗位卡》 活动前一天，西门接货车、南门迎宾茶歇、内场音控与宴会领班三块规矩散落在不同文件夹里。直接同时派出 3 个并行子代理分头站在 3 个现场岗位排查隐患并汇总成《三岗一页纸执行与避坑卡.html》；针对揪出的 3.1 米超高货车撞西门 2.8 米限高、两位司机缺身份证全名等急项，赶在 10:30 内部收齐前补出群发催办清单与如实留空待补的物业报备表。 活动前一天，接车、迎宾、音控三块现场规矩散落在不同文件夹里，一个人逐份翻找核对既慢又容易漏掉跨文档冲突。
+
+请直接同时派出 3 个并行子代理（subagents），分别站在三个现场岗位视角分头核查对应原件、揪出违规隐患：
+· 子代理 1（西门接车安保岗）：核查「06 现场/12月28日_西门车次回报.md」与「交付/07/场地现行有效规则一页底本.md」（或「02 场地/转发_西门进场与安保补充_1227.md」），排查超高货车、只报“x师傅”缺身份证真名、同一人昵称重算、无需走西门货梯的摄影小车，以及可挪去 14:40 二段窗口的轻货车；
+· 子代理 2（南门迎宾茶歇岗）：核查「06 现场/12月28日_迎宾组换班留言.md」、「05 采购和对账/巷口七号_小满确认留单.md」与补充邮件，提炼南门茶歇签收要点、员工客梯动线、停车收费准话与查座隐私红线；
+· 子代理 3（内场音控与领班归口岗）：核查「04 舞台/12月28日_舞台群_改动.md」、「06 现场/何总回话_12月28日_2118.md」与「01 筹备组/前台与各群汇总提问_1228下午.md」第 15、17、18 问，提炼个人电脑插 hdmi 禁令、手拧礼花炮禁令、酒店增减桌唯一指令归口人与抽奖铁律。
+最后由主线程汇总生成一页支持按三岗标签切换及 a4 清爽打印的「交付/10/三岗一页纸执行与避坑卡.html」。 针对刚才子代理 1 揪出来的西门外协车辆隐患，离 10:30 内部收集截止只剩最后几分钟了，请在「交付/10/」立刻补出两份实操文件：
+1. 「外协领队10点半催办清单.md」：逐家点名可直接复制发群的整改准话（顺程 336 号 3.1 米超高车换 661 号 2.4 米平顶车；催齐启声 713 郑师傅与叠印 082 冯师傅身份证真名；确认叠印梁成即阿成不重复报人数；通知弦外影像 904 商务小车停地下车库走南门客梯不占西门货车位；拾光花房 519 调往 14:40–15:10 二段轻软装窗口）。
+2. 「西门物业报备汇总表.csv」：把目前已核实的车牌尾号、调整后车高、拟进窗口、已知随车身份证全名填准，缺身份证真名处明确留空标“待补身份证全名”，绝不编造人名。 呼应前面《agents.md》立下的并行规矩，把一个 ai 当“三人项目小组”使：3 个子代理各自核对本岗关联原件再由主线程合龙，跨文档冲突（如车队报 3.1 米 vs 补充邮件西门雨棚限高 2.8 米）一眼就能撞出来；同时严守事实边界——原件只说“可以免费换平顶车”或还没收到司机身份证大名时，必须老实标“待确认 / 待补身份证全名”，绝不替人瞎填“已办妥”。 首轮核对《三岗一页纸执行与避坑卡.html》支持西门/南门/内场三岗切换与 a4 打印：精准揪出顺程 336 号 3.1 米车超西门 2.8 米限高（仅提及可换 661 号 2.4 米车但未拿回执）、713 郑师傅与 082 冯师傅缺身份证全名、梁成即阿成去重、904 摄影小车走地库南门客梯、519 花房挪 14:40 二段窗口、禁插个人电脑 hdmi、禁手拧礼花炮及加桌唯小禾签字归口。追问核对《外协领队10点半催办清单.md》与《西门物业报备汇总表.csv》，确认缺真名处留空标“待补身份证全名”，并在 10:30 内部收齐与 12:00 报酒店西门之间划清边界。">
+      <div class="card-head">
+        <div class="card-meta">
+          <span class="group-num">第 10 组</span>
+          <span class="skill-tag">多子代理并行分拣多路资料出《一页纸岗位卡》</span>
+        </div>
+        <div class="act-row"><span class="act-pill"><b>C 幕 · 首轮</b> · 18:13 – 20:51（2C4–2C5 三子代理分岗核查出避坑卡）</span><span class="act-pill"><b>C 幕 · 追问</b> · 20:51 – 21:58（2C5 10 点半催办清单与西门报备表）</span><span class="act-pill"><b>D 幕 · 核验</b> · 21:58 – 22:40（2D1 双时间节点与待补全名留空核验）</span></div>
+        <h2>把一个 AI 当三人小组使：派 3 个子代理同时排查多份资料，合出一页岗位避坑卡</h2>
+        <p class="problem-box"><b>解决的业务问题：</b>活动前一天，西门接货车、南门迎宾茶歇、内场音控与宴会领班三块规矩散落在不同文件夹里。直接同时派出 3 个并行子代理分头站在 3 个现场岗位排查隐患并汇总成《三岗一页纸执行与避坑卡.html》；针对揪出的 3.1 米超高货车撞西门 2.8 米限高、两位司机缺身份证全名等急项，赶在 10:30 内部收齐前补出群发催办清单与如实留空待补的物业报备表。</p>
+      </div>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge first">第一轮 · 核心提示词</span>
+            <span class="turn-time">18:36 – 20:51（C 幕 · 2C4–2C5 三岗并行排查现场冲突）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="q-10" aria-label="复制第 10 组第一轮提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="q-10">活动前一天，接车、迎宾、音控三块现场规矩散落在不同文件夹里，一个人逐份翻找核对既慢又容易漏掉跨文档冲突。
+
+请直接同时派出 3 个并行子代理（Subagents），分别站在三个现场岗位视角分头核查对应原件、揪出违规隐患：
+· 子代理 1（西门接车安保岗）：核查「06 现场/12月28日_西门车次回报.md」与「交付/07/场地现行有效规则一页底本.md」（或「02 场地/转发_西门进场与安保补充_1227.md」），排查超高货车、只报“X师傅”缺身份证真名、同一人昵称重算、无需走西门货梯的摄影小车，以及可挪去 14:40 二段窗口的轻货车；
+· 子代理 2（南门迎宾茶歇岗）：核查「06 现场/12月28日_迎宾组换班留言.md」、「05 采购和对账/巷口七号_小满确认留单.md」与补充邮件，提炼南门茶歇签收要点、员工客梯动线、停车收费准话与查座隐私红线；
+· 子代理 3（内场音控与领班归口岗）：核查「04 舞台/12月28日_舞台群_改动.md」、「06 现场/何总回话_12月28日_2118.md」与「01 筹备组/前台与各群汇总提问_1228下午.md」第 15、17、18 问，提炼个人电脑插 HDMI 禁令、手拧礼花炮禁令、酒店增减桌唯一指令归口人与抽奖铁律。
+最后由主线程汇总生成一页支持按三岗标签切换及 A4 清爽打印的「交付/10/三岗一页纸执行与避坑卡.html」。</pre>
+      </section>
+
+      <section class="turn-block">
+        <div class="turn-head">
+          <div>
+            <span class="turn-badge follow">第二轮 · 同对话追问 · 正片实演</span>
+            <span class="turn-time">20:51 – 21:58（C 幕 · 2C5 催办准话与缺名留空报备表）</span>
+          </div>
+          <button type="button" class="copy-btn" data-target="u-10" aria-label="复制第 10 组追问提示词">一键复制</button>
+        </div>
+        <pre class="prompt-text" id="u-10">针对刚才子代理 1 揪出来的西门外协车辆隐患，离 10:30 内部收集截止只剩最后几分钟了，请在「交付/10/」立刻补出两份实操文件：
+1. 「外协领队10点半催办清单.md」：逐家点名可直接复制发群的整改准话（顺程 336 号 3.1 米超高车换 661 号 2.4 米平顶车；催齐启声 713 郑师傅与叠印 082 冯师傅身份证真名；确认叠印梁成即阿成不重复报人数；通知弦外影像 904 商务小车停地下车库走南门客梯不占西门货车位；拾光花房 519 调往 14:40–15:10 二段轻软装窗口）。
+2. 「西门物业报备汇总表.csv」：把目前已核实的车牌尾号、调整后车高、拟进窗口、已知随车身份证全名填准，缺身份证真名处明确留空标“待补身份证全名”，绝不编造人名。</pre>
+      </section>
+
+      <details class="notes-fold">
+        <summary>设计思路与验收核对要点（点击展开）</summary>
+        <div class="notes-body">
+          <p><b>为什么要这样写：</b>呼应前面《AGENTS.md》立下的并行规矩，把一个 AI 当“三人项目小组”使：3 个子代理各自核对本岗关联原件再由主线程合龙，跨文档冲突（如车队报 3.1 米 vs 补充邮件西门雨棚限高 2.8 米）一眼就能撞出来；同时严守事实边界——原件只说“可以免费换平顶车”或还没收到司机身份证大名时，必须老实标“待确认 / 待补身份证全名”，绝不替人瞎填“已办妥”。</p>
+          <p><b>实操核对要点：</b>首轮核对《三岗一页纸执行与避坑卡.html》支持西门/南门/内场三岗切换与 A4 打印：精准揪出顺程 336 号 3.1 米车超西门 2.8 米限高（仅提及可换 661 号 2.4 米车但未拿回执）、713 郑师傅与 082 冯师傅缺身份证全名、梁成即阿成去重、904 摄影小车走地库南门客梯、519 花房挪 14:40 二段窗口、禁插个人电脑 HDMI、禁手拧礼花炮及加桌唯小禾签字归口。追问核对《外协领队10点半催办清单.md》与《西门物业报备汇总表.csv》，确认缺真名处留空标“待补身份证全名”，并在 10:30 内部收齐与 12:00 报酒店西门之间划清边界。</p>
+        </div>
+      </details>
+    </article>
+      <div class="empty-state" id="emptyState">未找到匹配的提示词，请清空搜索词或切换“全部幕次”。</div>
+    </main>
+
+    <footer>
+      <span>《一人半径》EP02 · 取消 120 元优惠，只贵 36 元？我让 AI 分头核预算、排现场雷</span>
+      <span>单文件离线归档 · 可直接复制用于日常办公复测</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var activeAct = "ALL";
+      var searchInput = document.getElementById("searchInput");
+      var matchCount = document.getElementById("matchCount");
+      var emptyState = document.getElementById("emptyState");
+      var cards = Array.prototype.slice.call(document.querySelectorAll(".prompt-card"));
+      var actBtns = Array.prototype.slice.call(document.querySelectorAll(".nav-btn"));
+
+      function applyFilter() {
+        var q = (searchInput.value || "").trim().toLowerCase();
+        var shown = 0;
+        cards.forEach(function (card) {
+          var acts = (card.getAttribute("data-acts") || "").split(",");
+          var blob = card.getAttribute("data-search") || "";
+          var actOk = activeAct === "ALL" || acts.indexOf(activeAct) !== -1;
+          var qOk = !q || blob.indexOf(q) !== -1;
+          var visible = actOk && qOk;
+          card.classList.toggle("hidden", !visible);
+          if (visible) shown += 1;
+        });
+        matchCount.textContent = "显示 " + shown + " / " + cards.length + " 组";
+        emptyState.classList.toggle("show", shown === 0);
+      }
+
+      actBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeAct = btn.getAttribute("data-act");
+          actBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+          applyFilter();
+        });
+      });
+
+      searchInput.addEventListener("input", applyFilter);
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      function flashCopied(btn) {
+        clearTimeout(btn._timer);
+        btn.textContent = "已复制 ✓";
+        btn.classList.add("copied");
+        btn._timer = setTimeout(function () {
+          btn.textContent = "一键复制";
+          btn.classList.remove("copied");
+        }, 1800);
+      }
+
+      document.querySelectorAll(".copy-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var targetId = btn.getAttribute("data-target");
+          var pre = document.getElementById(targetId);
+          if (!pre) return;
+          var text = pre.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              flashCopied(btn);
+            }, function () {
+              if (fallbackCopy(text)) flashCopied(btn);
+            });
+          } else {
+            if (fallbackCopy(text)) flashCopied(btn);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
